@@ -1,6 +1,6 @@
 ---
 title: "Nations Championship 2026"
-date: 2026-11-27 6:00:00 -0500
+date: 2026-11-30 6:00:00 -0500
 categories: rugby model review projection
 layout: page
 aside:
@@ -83,18 +83,18 @@ aside:
 
 |              | Reach Final   | Win Final   |
 |:-------------|:--------------|:------------|
-| Scotland     | 100.0 %       | 79.8 %      |
-| Wales        | 100.0 %       | 78.6 %      |
-| Ireland      | 100.0 %       | 77.4 %      |
-| Italy        | 100.0 %       | 68.7 %      |
-| France       | 100.0 %       | 63.3 %      |
-| New Zealand  | 100.0 %       | 57.7 %      |
-| England      | 100.0 %       | 42.3 %      |
-| South Africa | 100.0 %       | 36.7 %      |
-| Fiji         | 100.0 %       | 31.3 %      |
-| Australia    | 100.0 %       | 22.6 %      |
-| Japan        | 100.0 %       | 21.4 %      |
-| Argentina    | 100.0 %       | 20.2 %      |
+| Wales        | 100.0 %       | 89.7 %      |
+| Ireland      | 100.0 %       | 87.1 %      |
+| Scotland     | 100.0 %       | 80.7 %      |
+| England      | 100.0 %       | 69.9 %      |
+| France       | 100.0 %       | 65.5 %      |
+| Italy        | 100.0 %       | 56.1 %      |
+| Fiji         | 100.0 %       | 43.9 %      |
+| South Africa | 100.0 %       | 34.5 %      |
+| New Zealand  | 100.0 %       | 30.1 %      |
+| Argentina    | 100.0 %       | 19.3 %      |
+| Australia    | 100.0 %       | 12.9 %      |
+| Japan        | 100.0 %       | 10.3 %      |
 
 
 
@@ -102,86 +102,16 @@ aside:
 
 | Model | Percent Correct Predictions | Spread Error |
 | ------ | ------ | ------ |
-| Club Level | 81.2% | 12.6 |
+| Club Level | 76.2% | 15.0 |
 | Player Level: Lineup | nan% | nan |
 | Player Level: Minutes | nan% | nan |
 
 
 ## Future Predictions
 ### Week 7
-#### England V New Zealand on 2026-11-26
-
-Average Margin: New Zealand by 1.4
-
-<p float="left">
-<img src="plots/2026-11-26-England_V_NewZealand_club_performances.png" width="32%" />
-<img src="plots/2026-11-26-England_V_NewZealand_club_resultbar.png" width="32%" />
-<img src="plots/2026-11-26-England_V_NewZealand_club_spreads.png" width="32%" />
-</p>
-
-#### France V South Africa on 2026-11-26
-
-Average Margin: France by 3.5
-
-<p float="left">
-<img src="plots/2026-11-26-France_V_SouthAfrica_club_performances.png" width="32%" />
-<img src="plots/2026-11-26-France_V_SouthAfrica_club_resultbar.png" width="32%" />
-<img src="plots/2026-11-26-France_V_SouthAfrica_club_spreads.png" width="32%" />
-</p>
-
-#### Scotland V Argentina on 2026-11-26
-
-Average Margin: Scotland by 9.4
-
-<p float="left">
-<img src="plots/2026-11-26-Scotland_V_Argentina_club_performances.png" width="32%" />
-<img src="plots/2026-11-26-Scotland_V_Argentina_club_resultbar.png" width="32%" />
-<img src="plots/2026-11-26-Scotland_V_Argentina_club_spreads.png" width="32%" />
-</p>
-
-#### Wales V Japan on 2026-11-26
-
-Average Margin: Wales by 9.3
-
-<p float="left">
-<img src="plots/2026-11-26-Wales_V_Japan_club_performances.png" width="32%" />
-<img src="plots/2026-11-26-Wales_V_Japan_club_resultbar.png" width="32%" />
-<img src="plots/2026-11-26-Wales_V_Japan_club_spreads.png" width="32%" />
-</p>
-
-#### Italy V Fiji on 2026-11-26
-
-Average Margin: Italy by 5.8
-
-<p float="left">
-<img src="plots/2026-11-26-Italy_V_Fiji_club_performances.png" width="32%" />
-<img src="plots/2026-11-26-Italy_V_Fiji_club_resultbar.png" width="32%" />
-<img src="plots/2026-11-26-Italy_V_Fiji_club_spreads.png" width="32%" />
-</p>
-
-#### Ireland V Australia on 2026-11-26
-
-Average Margin: Ireland by 8.4
-
-<p float="left">
-<img src="plots/2026-11-26-Ireland_V_Australia_club_performances.png" width="32%" />
-<img src="plots/2026-11-26-Ireland_V_Australia_club_resultbar.png" width="32%" />
-<img src="plots/2026-11-26-Ireland_V_Australia_club_spreads.png" width="32%" />
-</p>
-
-#### Ireland V Australia on 2026/11/27
-
-Average Margin: Ireland by 10.9
-
-<p float="left">
-<img src="plots/2026-11-27-Ireland_V_Australia_club_performances.png" width="32%" />
-<img src="plots/2026-11-27-Ireland_V_Australia_club_resultbar.png" width="32%" />
-<img src="plots/2026-11-27-Ireland_V_Australia_club_spreads.png" width="32%" />
-</p>
-
 #### Italy V Fiji on 2026/11/27
 
-Average Margin: Italy by 2.5
+Average Margin: Italy by 1.9
 
 <p float="left">
 <img src="plots/2026-11-27-Italy_V_Fiji_club_performances.png" width="32%" />
@@ -189,19 +119,19 @@ Average Margin: Italy by 2.5
 <img src="plots/2026-11-27-Italy_V_Fiji_club_spreads.png" width="32%" />
 </p>
 
-#### Wales V Japan on 2026/11/28
+#### Ireland V Australia on 2026/11/27
 
-Average Margin: Wales by 12.8
+Average Margin: Ireland by 11.3
 
 <p float="left">
-<img src="plots/2026-11-28-Wales_V_Japan_club_performances.png" width="32%" />
-<img src="plots/2026-11-28-Wales_V_Japan_club_resultbar.png" width="32%" />
-<img src="plots/2026-11-28-Wales_V_Japan_club_spreads.png" width="32%" />
+<img src="plots/2026-11-27-Ireland_V_Australia_club_performances.png" width="32%" />
+<img src="plots/2026-11-27-Ireland_V_Australia_club_resultbar.png" width="32%" />
+<img src="plots/2026-11-27-Ireland_V_Australia_club_spreads.png" width="32%" />
 </p>
 
 #### England V New Zealand on 2026/11/28
 
-Average Margin: England by 6.0
+Average Margin: England by 5.7
 
 <p float="left">
 <img src="plots/2026-11-28-England_V_NewZealand_club_performances.png" width="32%" />
@@ -209,22 +139,32 @@ Average Margin: England by 6.0
 <img src="plots/2026-11-28-England_V_NewZealand_club_spreads.png" width="32%" />
 </p>
 
-#### Scotland V Argentina on 2026/11/29
+#### Wales V Japan on 2026/11/28
 
-Average Margin: Scotland by 8.7
+Average Margin: Wales by 12.5
 
 <p float="left">
-<img src="plots/2026-11-29-Scotland_V_Argentina_club_performances.png" width="32%" />
-<img src="plots/2026-11-29-Scotland_V_Argentina_club_resultbar.png" width="32%" />
-<img src="plots/2026-11-29-Scotland_V_Argentina_club_spreads.png" width="32%" />
+<img src="plots/2026-11-28-Wales_V_Japan_club_performances.png" width="32%" />
+<img src="plots/2026-11-28-Wales_V_Japan_club_resultbar.png" width="32%" />
+<img src="plots/2026-11-28-Wales_V_Japan_club_spreads.png" width="32%" />
 </p>
 
 #### France V South Africa on 2026/11/29
 
-Average Margin: France by 3.9
+Average Margin: France by 4.2
 
 <p float="left">
 <img src="plots/2026-11-29-France_V_SouthAfrica_club_performances.png" width="32%" />
 <img src="plots/2026-11-29-France_V_SouthAfrica_club_resultbar.png" width="32%" />
 <img src="plots/2026-11-29-France_V_SouthAfrica_club_spreads.png" width="32%" />
+</p>
+
+#### Scotland V Argentina on 2026/11/29
+
+Average Margin: Scotland by 8.9
+
+<p float="left">
+<img src="plots/2026-11-29-Scotland_V_Argentina_club_performances.png" width="32%" />
+<img src="plots/2026-11-29-Scotland_V_Argentina_club_resultbar.png" width="32%" />
+<img src="plots/2026-11-29-Scotland_V_Argentina_club_spreads.png" width="32%" />
 </p>

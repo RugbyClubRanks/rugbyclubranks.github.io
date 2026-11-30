@@ -1,6 +1,6 @@
 ---
 title: "International Test Match 2026"
-date: 2026-11-27 6:00:00 -0500
+date: 2026-11-30 6:00:00 -0500
 categories: rugby model review projection
 layout: page
 aside:
@@ -22,7 +22,7 @@ aside:
 ### Week 8
 #### New Zealand V Australia on 2026/10/01
 
-Average Margin: New Zealand by 11.4
+Average Margin: New Zealand by 11.6
 
 <p float="left">
 <img src="plots/2026-10-01-NewZealand_V_Australia_club_performances.png" width="32%" />
@@ -33,7 +33,7 @@ Average Margin: New Zealand by 11.4
 ### Week 9
 #### Peru V Cayman Islands on 2026/11/21
 
-Average Margin: Peru by 15.9
+Average Margin: Peru by 15.5
 
 <p float="left">
 <img src="plots/2026-11-21-Peru_V_CaymanIslands_club_performances.png" width="32%" />

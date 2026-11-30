@@ -1,6 +1,6 @@
 ---
 title: "Division de Honor de Rugby 26/27"
-date: 2026-11-27 6:00:00 -0500
+date: 2026-11-30 6:00:00 -0500
 categories: rugby model review projection
 layout: page
 aside:
@@ -31,16 +31,16 @@ aside:
 
 | Club                |   To Play |   Projected Wins |   Projected Differential |   Projected Losing Bonus Points | Projected Try Bonus Points   |   Projected Competition Points |
 |:--------------------|----------:|-----------------:|-------------------------:|--------------------------------:|:-----------------------------|-------------------------------:|
-| Aparejadores Burgos |         4 |            3.22  |                   64.102 |                           0.346 |                              |                         13.34  |
-| VRAC                |         4 |            2.978 |                   49.065 |                           0.426 |                              |                         12.492 |
-| Alcobendas          |         4 |            2.612 |                   24.376 |                           0.633 |                              |                         11.291 |
-| El Salvador         |         4 |            2.37  |                   13.867 |                           0.682 |                              |                         10.368 |
-| Ordizia             |         4 |            1.795 |                   -2.934 |                           0.63  |                              |                          7.958 |
-| Cisneros            |         4 |            1.725 |                   -9.596 |                           0.628 |                              |                          7.694 |
-| UE Santboiana       |         4 |            1.499 |                  -19.274 |                           0.678 |                              |                          6.846 |
-| C.R. La Vila        |         4 |            1.495 |                  -15.849 |                           0.643 |                              |                          6.825 |
-| Liceo Frances       |         4 |            0.983 |                  -52.283 |                           0.503 |                              |                          4.537 |
-| CRC Pozuelo Rugby   |         4 |            0.921 |                  -51.474 |                           0.518 |                              |                          4.336 |
+| Aparejadores Burgos |         4 |            3.263 |                   63.971 |                           0.307 |                              |                         13.471 |
+| VRAC                |         4 |            2.967 |                   48.13  |                           0.428 |                              |                         12.432 |
+| Alcobendas          |         4 |            2.733 |                   26.856 |                           0.577 |                              |                         11.725 |
+| El Salvador         |         4 |            2.323 |                   13.272 |                           0.709 |                              |                         10.237 |
+| Ordizia             |         4 |            1.768 |                   -2.258 |                           0.643 |                              |                          7.927 |
+| Cisneros            |         4 |            1.663 |                  -10.129 |                           0.677 |                              |                          7.533 |
+| C.R. La Vila        |         4 |            1.485 |                  -15.968 |                           0.597 |                              |                          6.735 |
+| UE Santboiana       |         4 |            1.393 |                  -20.752 |                           0.718 |                              |                          6.504 |
+| Liceo Frances       |         4 |            1.007 |                  -51.68  |                           0.488 |                              |                          4.642 |
+| CRC Pozuelo Rugby   |         4 |            0.95  |                  -51.442 |                           0.532 |                              |                          4.47  |
 
 
 
@@ -48,16 +48,16 @@ aside:
 
 | Club                |   Played |   Wins |   Point Differential |   Losing Bonus Points |   Try Bonus Points |   Competition Points |
 |:--------------------|---------:|-------:|---------------------:|----------------------:|-------------------:|---------------------:|
-| VRAC                |        6 |  4.978 |               79.065 |                 0.426 |                  1 |               21.492 |
-| Aparejadores Burgos |        6 |  5.22  |               88.102 |                 0.346 |                    |               21.34  |
-| Alcobendas          |        6 |  4.612 |               81.376 |                 0.633 |                  1 |               20.291 |
-| Ordizia             |        6 |  3.795 |               36.066 |                 0.63  |                  1 |               16.958 |
-| El Salvador         |        6 |  3.37  |               19.867 |                 1.682 |                  1 |               16.368 |
-| UE Santboiana       |        6 |  2.499 |              -24.274 |                 0.678 |                    |               10.846 |
-| C.R. La Vila        |        6 |  1.495 |              -28.849 |                 2.643 |                    |                8.825 |
-| Cisneros            |        6 |  1.725 |              -57.596 |                 0.628 |                    |                7.694 |
-| CRC Pozuelo Rugby   |        6 |  0.921 |              -75.474 |                 1.518 |                    |                5.336 |
-| Liceo Frances       |        6 |  0.983 |             -118.283 |                 0.503 |                    |                4.537 |
+| Aparejadores Burgos |        6 |  5.263 |               87.971 |                 0.307 |                    |               21.471 |
+| VRAC                |        6 |  4.967 |               78.13  |                 0.428 |                  1 |               21.432 |
+| Alcobendas          |        6 |  4.733 |               83.856 |                 0.577 |                  1 |               20.725 |
+| Ordizia             |        6 |  3.768 |               36.742 |                 0.643 |                  1 |               16.927 |
+| El Salvador         |        6 |  3.323 |               19.272 |                 1.709 |                  1 |               16.237 |
+| UE Santboiana       |        6 |  2.393 |              -25.752 |                 0.718 |                    |               10.504 |
+| C.R. La Vila        |        6 |  1.485 |              -28.968 |                 2.597 |                    |                8.735 |
+| Cisneros            |        6 |  1.663 |              -58.129 |                 0.677 |                    |                7.533 |
+| CRC Pozuelo Rugby   |        6 |  0.95  |              -75.442 |                 1.532 |                    |                5.47  |
+| Liceo Frances       |        6 |  1.007 |             -117.68  |                 0.488 |                    |                4.642 |
 
 
 
@@ -65,21 +65,21 @@ aside:
 
 | Model | Percent Correct Predictions | Spread Error |
 | ------ | ------ | ------ |
-| Club Level | 70.0% | 13.1 |
+| Club Level | 76.7% | 11.9 |
 | Player Level: Lineup | nan% | nan |
 | Player Level: Minutes | nan% | nan |
 
 
 ## Future Predictions
 ### Week 3
-#### UE Santboiana V Alcobendas on 2026/12/12
+#### C.R. La Vila V Liceo Frances on 2026/12/12
 
-Average Margin: Alcobendas by 1.5
+Average Margin: C.R. La Vila by 10.8
 
 <p float="left">
-<img src="plots/2026-12-12-UESantboiana_V_Alcobendas_club_performances.png" width="32%" />
-<img src="plots/2026-12-12-UESantboiana_V_Alcobendas_club_resultbar.png" width="32%" />
-<img src="plots/2026-12-12-UESantboiana_V_Alcobendas_club_spreads.png" width="32%" />
+<img src="plots/2026-12-12-C.R.LaVila_V_LiceoFrances_club_performances.png" width="32%" />
+<img src="plots/2026-12-12-C.R.LaVila_V_LiceoFrances_club_resultbar.png" width="32%" />
+<img src="plots/2026-12-12-C.R.LaVila_V_LiceoFrances_club_spreads.png" width="32%" />
 </p>
 
 #### VRAC V CRC Pozuelo Rugby on 2026/12/12
@@ -92,19 +92,19 @@ Average Margin: VRAC by 24.5
 <img src="plots/2026-12-12-VRAC_V_CRCPozueloRugby_club_spreads.png" width="32%" />
 </p>
 
-#### C.R. La Vila V Liceo Frances on 2026/12/12
+#### UE Santboiana V Alcobendas on 2026/12/12
 
-Average Margin: C.R. La Vila by 10.2
+Average Margin: Alcobendas by 2.1
 
 <p float="left">
-<img src="plots/2026-12-12-C.R.LaVila_V_LiceoFrances_club_performances.png" width="32%" />
-<img src="plots/2026-12-12-C.R.LaVila_V_LiceoFrances_club_resultbar.png" width="32%" />
-<img src="plots/2026-12-12-C.R.LaVila_V_LiceoFrances_club_spreads.png" width="32%" />
+<img src="plots/2026-12-12-UESantboiana_V_Alcobendas_club_performances.png" width="32%" />
+<img src="plots/2026-12-12-UESantboiana_V_Alcobendas_club_resultbar.png" width="32%" />
+<img src="plots/2026-12-12-UESantboiana_V_Alcobendas_club_spreads.png" width="32%" />
 </p>
 
 #### Aparejadores Burgos V Ordizia on 2026/12/13
 
-Average Margin: Aparejadores Burgos by 15.4
+Average Margin: Aparejadores Burgos by 14.9
 
 <p float="left">
 <img src="plots/2026-12-13-AparejadoresBurgos_V_Ordizia_club_performances.png" width="32%" />
@@ -114,7 +114,7 @@ Average Margin: Aparejadores Burgos by 15.4
 
 #### Cisneros V El Salvador on 2026/12/13
 
-Average Margin: El Salvador by 5.9
+Average Margin: El Salvador by 6.2
 
 <p float="left">
 <img src="plots/2026-12-13-Cisneros_V_ElSalvador_club_performances.png" width="32%" />
@@ -123,19 +123,9 @@ Average Margin: El Salvador by 5.9
 </p>
 
 ### Week 4
-#### El Salvador V Aparejadores Burgos on 2026/12/19
-
-Average Margin: El Salvador by 0.6
-
-<p float="left">
-<img src="plots/2026-12-19-ElSalvador_V_AparejadoresBurgos_club_performances.png" width="32%" />
-<img src="plots/2026-12-19-ElSalvador_V_AparejadoresBurgos_club_resultbar.png" width="32%" />
-<img src="plots/2026-12-19-ElSalvador_V_AparejadoresBurgos_club_spreads.png" width="32%" />
-</p>
-
 #### Liceo Frances V Cisneros on 2026/12/19
 
-Average Margin: Liceo Frances by 1.8
+Average Margin: Liceo Frances by 1.7
 
 <p float="left">
 <img src="plots/2026-12-19-LiceoFrances_V_Cisneros_club_performances.png" width="32%" />
@@ -143,9 +133,29 @@ Average Margin: Liceo Frances by 1.8
 <img src="plots/2026-12-19-LiceoFrances_V_Cisneros_club_spreads.png" width="32%" />
 </p>
 
+#### CRC Pozuelo Rugby V C.R. La Vila on 2026/12/19
+
+Average Margin: CRC Pozuelo Rugby by 4.0
+
+<p float="left">
+<img src="plots/2026-12-19-CRCPozueloRugby_V_C.R.LaVila_club_performances.png" width="32%" />
+<img src="plots/2026-12-19-CRCPozueloRugby_V_C.R.LaVila_club_resultbar.png" width="32%" />
+<img src="plots/2026-12-19-CRCPozueloRugby_V_C.R.LaVila_club_spreads.png" width="32%" />
+</p>
+
+#### El Salvador V Aparejadores Burgos on 2026/12/19
+
+Average Margin: Aparejadores Burgos by 0.2
+
+<p float="left">
+<img src="plots/2026-12-19-ElSalvador_V_AparejadoresBurgos_club_performances.png" width="32%" />
+<img src="plots/2026-12-19-ElSalvador_V_AparejadoresBurgos_club_resultbar.png" width="32%" />
+<img src="plots/2026-12-19-ElSalvador_V_AparejadoresBurgos_club_spreads.png" width="32%" />
+</p>
+
 #### UE Santboiana V Ordizia on 2026/12/19
 
-Average Margin: UE Santboiana by 6.9
+Average Margin: UE Santboiana by 6.4
 
 <p float="left">
 <img src="plots/2026-12-19-UESantboiana_V_Ordizia_club_performances.png" width="32%" />
@@ -155,7 +165,7 @@ Average Margin: UE Santboiana by 6.9
 
 #### Alcobendas V VRAC on 2026/12/19
 
-Average Margin: Alcobendas by 3.4
+Average Margin: Alcobendas by 4.6
 
 <p float="left">
 <img src="plots/2026-12-19-Alcobendas_V_VRAC_club_performances.png" width="32%" />
@@ -163,25 +173,25 @@ Average Margin: Alcobendas by 3.4
 <img src="plots/2026-12-19-Alcobendas_V_VRAC_club_spreads.png" width="32%" />
 </p>
 
-#### CRC Pozuelo Rugby V C.R. La Vila on 2026/12/19
+### Week 5
+#### Aparejadores Burgos V Liceo Frances on 2027/01/16
 
-Average Margin: CRC Pozuelo Rugby by 3.5
+Average Margin: Aparejadores Burgos by 25.5
 
 <p float="left">
-<img src="plots/2026-12-19-CRCPozueloRugby_V_C.R.LaVila_club_performances.png" width="32%" />
-<img src="plots/2026-12-19-CRCPozueloRugby_V_C.R.LaVila_club_resultbar.png" width="32%" />
-<img src="plots/2026-12-19-CRCPozueloRugby_V_C.R.LaVila_club_spreads.png" width="32%" />
+<img src="plots/2027-01-16-AparejadoresBurgos_V_LiceoFrances_club_performances.png" width="32%" />
+<img src="plots/2027-01-16-AparejadoresBurgos_V_LiceoFrances_club_resultbar.png" width="32%" />
+<img src="plots/2027-01-16-AparejadoresBurgos_V_LiceoFrances_club_spreads.png" width="32%" />
 </p>
 
-### Week 5
-#### C.R. La Vila V Alcobendas on 2027/01/16
+#### VRAC V UE Santboiana on 2027/01/16
 
-Average Margin: Alcobendas by 9.9
+Average Margin: VRAC by 15.8
 
 <p float="left">
-<img src="plots/2027-01-16-C.R.LaVila_V_Alcobendas_club_performances.png" width="32%" />
-<img src="plots/2027-01-16-C.R.LaVila_V_Alcobendas_club_resultbar.png" width="32%" />
-<img src="plots/2027-01-16-C.R.LaVila_V_Alcobendas_club_spreads.png" width="32%" />
+<img src="plots/2027-01-16-VRAC_V_UESantboiana_club_performances.png" width="32%" />
+<img src="plots/2027-01-16-VRAC_V_UESantboiana_club_resultbar.png" width="32%" />
+<img src="plots/2027-01-16-VRAC_V_UESantboiana_club_spreads.png" width="32%" />
 </p>
 
 #### Ordizia V El Salvador on 2027/01/16
@@ -194,19 +204,19 @@ Average Margin: Ordizia by 2.0
 <img src="plots/2027-01-16-Ordizia_V_ElSalvador_club_spreads.png" width="32%" />
 </p>
 
-#### VRAC V UE Santboiana on 2027/01/16
+#### C.R. La Vila V Alcobendas on 2027/01/16
 
-Average Margin: VRAC by 15.2
+Average Margin: Alcobendas by 10.5
 
 <p float="left">
-<img src="plots/2027-01-16-VRAC_V_UESantboiana_club_performances.png" width="32%" />
-<img src="plots/2027-01-16-VRAC_V_UESantboiana_club_resultbar.png" width="32%" />
-<img src="plots/2027-01-16-VRAC_V_UESantboiana_club_spreads.png" width="32%" />
+<img src="plots/2027-01-16-C.R.LaVila_V_Alcobendas_club_performances.png" width="32%" />
+<img src="plots/2027-01-16-C.R.LaVila_V_Alcobendas_club_resultbar.png" width="32%" />
+<img src="plots/2027-01-16-C.R.LaVila_V_Alcobendas_club_spreads.png" width="32%" />
 </p>
 
 #### Cisneros V CRC Pozuelo Rugby on 2027/01/16
 
-Average Margin: Cisneros by 7.7
+Average Margin: Cisneros by 7.5
 
 <p float="left">
 <img src="plots/2027-01-16-Cisneros_V_CRCPozueloRugby_club_performances.png" width="32%" />
@@ -214,30 +224,10 @@ Average Margin: Cisneros by 7.7
 <img src="plots/2027-01-16-Cisneros_V_CRCPozueloRugby_club_spreads.png" width="32%" />
 </p>
 
-#### Aparejadores Burgos V Liceo Frances on 2027/01/16
-
-Average Margin: Aparejadores Burgos by 26.4
-
-<p float="left">
-<img src="plots/2027-01-16-AparejadoresBurgos_V_LiceoFrances_club_performances.png" width="32%" />
-<img src="plots/2027-01-16-AparejadoresBurgos_V_LiceoFrances_club_resultbar.png" width="32%" />
-<img src="plots/2027-01-16-AparejadoresBurgos_V_LiceoFrances_club_spreads.png" width="32%" />
-</p>
-
 ### Week 6
-#### Cisneros V Alcobendas on 2027/01/23
-
-Average Margin: Alcobendas by 9.6
-
-<p float="left">
-<img src="plots/2027-01-23-Cisneros_V_Alcobendas_club_performances.png" width="32%" />
-<img src="plots/2027-01-23-Cisneros_V_Alcobendas_club_resultbar.png" width="32%" />
-<img src="plots/2027-01-23-Cisneros_V_Alcobendas_club_spreads.png" width="32%" />
-</p>
-
 #### Aparejadores Burgos V CRC Pozuelo Rugby on 2027/01/23
 
-Average Margin: Aparejadores Burgos by 22.8
+Average Margin: Aparejadores Burgos by 23.4
 
 <p float="left">
 <img src="plots/2027-01-23-AparejadoresBurgos_V_CRCPozueloRugby_club_performances.png" width="32%" />
@@ -247,7 +237,7 @@ Average Margin: Aparejadores Burgos by 22.8
 
 #### El Salvador V UE Santboiana on 2027/01/23
 
-Average Margin: El Salvador by 9.4
+Average Margin: El Salvador by 9.2
 
 <p float="left">
 <img src="plots/2027-01-23-ElSalvador_V_UESantboiana_club_performances.png" width="32%" />
@@ -255,9 +245,19 @@ Average Margin: El Salvador by 9.4
 <img src="plots/2027-01-23-ElSalvador_V_UESantboiana_club_spreads.png" width="32%" />
 </p>
 
+#### Ordizia V Liceo Frances on 2027/01/23
+
+Average Margin: Ordizia by 17.1
+
+<p float="left">
+<img src="plots/2027-01-23-Ordizia_V_LiceoFrances_club_performances.png" width="32%" />
+<img src="plots/2027-01-23-Ordizia_V_LiceoFrances_club_resultbar.png" width="32%" />
+<img src="plots/2027-01-23-Ordizia_V_LiceoFrances_club_spreads.png" width="32%" />
+</p>
+
 #### C.R. La Vila V VRAC on 2027/01/23
 
-Average Margin: VRAC by 12.8
+Average Margin: VRAC by 12.4
 
 <p float="left">
 <img src="plots/2027-01-23-C.R.LaVila_V_VRAC_club_performances.png" width="32%" />
@@ -265,12 +265,12 @@ Average Margin: VRAC by 12.8
 <img src="plots/2027-01-23-C.R.LaVila_V_VRAC_club_spreads.png" width="32%" />
 </p>
 
-#### Ordizia V Liceo Frances on 2027/01/23
+#### Cisneros V Alcobendas on 2027/01/23
 
-Average Margin: Ordizia by 17.4
+Average Margin: Alcobendas by 9.7
 
 <p float="left">
-<img src="plots/2027-01-23-Ordizia_V_LiceoFrances_club_performances.png" width="32%" />
-<img src="plots/2027-01-23-Ordizia_V_LiceoFrances_club_resultbar.png" width="32%" />
-<img src="plots/2027-01-23-Ordizia_V_LiceoFrances_club_spreads.png" width="32%" />
+<img src="plots/2027-01-23-Cisneros_V_Alcobendas_club_performances.png" width="32%" />
+<img src="plots/2027-01-23-Cisneros_V_Alcobendas_club_resultbar.png" width="32%" />
+<img src="plots/2027-01-23-Cisneros_V_Alcobendas_club_spreads.png" width="32%" />
 </p>
