@@ -1,6 +1,6 @@
 ---
 title: "Rugby Europe Super Cup 2026"
-date: 2026-11-30 6:00:00 -0500
+date: 2026-12-03 6:00:00 -0500
 categories: rugby model review projection
 layout: page
 aside:
@@ -27,11 +27,11 @@ aside:
 
 | Club                   |   To Play |   Projected Wins |   Projected Differential |   Projected Losing Bonus Points | Projected Try Bonus Points   |   Projected Competition Points |
 |:-----------------------|----------:|-----------------:|-------------------------:|--------------------------------:|:-----------------------------|-------------------------------:|
-| Lusitanos XV           |         2 |            1.747 |                   43.364 |                           0.133 |                              |                          7.173 |
-| Brussels Devils        |         2 |            0.944 |                   -0.814 |                           0.108 |                              |                          3.914 |
-| Romanian Wolves        |         1 |            0.911 |                   33.882 |                           0.04  |                              |                          3.712 |
-| Bohemia Rugby Warriors |         2 |            0.196 |                  -59.29  |                           0.12  |                              |                          0.954 |
-| Delta                  |         1 |            0.151 |                  -17.142 |                           0.12  |                              |                          0.768 |
+| Lusitanos XV           |         2 |            1.782 |                   46.029 |                           0.12  |                              |                          7.3   |
+| Brussels Devils        |         2 |            0.914 |                   -3.443 |                           0.108 |                              |                          3.796 |
+| Romanian Wolves        |         1 |            0.911 |                   32.179 |                           0.029 |                              |                          3.693 |
+| Bohemia Rugby Warriors |         2 |            0.203 |                  -57.027 |                           0.143 |                              |                          0.993 |
+| Delta                  |         1 |            0.145 |                  -17.738 |                           0.123 |                              |                          0.741 |
 
 
 
@@ -39,12 +39,12 @@ aside:
 
 | Club                     |   Played |   Wins |   Point Differential |   Losing Bonus Points |   Try Bonus Points |   Competition Points |
 |:-------------------------|---------:|-------:|---------------------:|----------------------:|-------------------:|---------------------:|
-| Lusitanos XV             |        6 |  4.747 |              201.364 |                 0.133 |                    |               19.173 |
-| Delta                    |        6 |  3.151 |               -7.142 |                 1.12  |                    |               13.768 |
-| Romanian Wolves          |        4 |  2.911 |              -25.118 |                 0.04  |                  1 |               12.712 |
+| Lusitanos XV             |        6 |  4.782 |              204.029 |                 0.12  |                    |               19.3   |
+| Delta                    |        6 |  3.145 |               -7.738 |                 1.123 |                    |               13.741 |
+| Romanian Wolves          |        4 |  2.911 |              -26.821 |                 0.029 |                  1 |               12.693 |
 | Castilla y Leon Iberians |        2 |  2     |               30     |                 0     |                    |                8     |
-| Brussels Devils          |        6 |  0.944 |              -62.814 |                 3.108 |                  1 |                7.914 |
-| Bohemia Rugby Warriors   |        4 |  0.196 |             -136.29  |                 0.12  |                    |                0.954 |
+| Brussels Devils          |        6 |  0.914 |              -65.443 |                 3.108 |                  1 |                7.796 |
+| Bohemia Rugby Warriors   |        4 |  0.203 |             -134.027 |                 0.143 |                    |                0.993 |
 
 
 
@@ -52,7 +52,7 @@ aside:
 
 | Model | Percent Correct Predictions | Spread Error |
 | ------ | ------ | ------ |
-| Club Level | 85.7% | 19.9 |
+| Club Level | 85.7% | 17.7 |
 | Player Level: Lineup | nan% | nan |
 | Player Level: Minutes | nan% | nan |
 
@@ -61,7 +61,7 @@ aside:
 ### Week 6
 #### Romanian Wolves V Bohemia Rugby Warriors on 2026/12/05
 
-Average Margin: Romanian Wolves by 33.9
+Average Margin: Romanian Wolves by 32.2
 
 <p float="left">
 <img src="plots/2026-12-05-RomanianWolves_V_BohemiaRugbyWarriors_club_performances.png" width="32%" />
@@ -71,7 +71,7 @@ Average Margin: Romanian Wolves by 33.9
 
 #### Lusitanos XV V Brussels Devils on 2026/12/05
 
-Average Margin: Lusitanos XV by 26.2
+Average Margin: Lusitanos XV by 28.3
 
 <p float="left">
 <img src="plots/2026-12-05-LusitanosXV_V_BrusselsDevils_club_performances.png" width="32%" />
@@ -82,7 +82,7 @@ Average Margin: Lusitanos XV by 26.2
 ### Week 7
 #### Brussels Devils V Bohemia Rugby Warriors on 2026/12/12
 
-Average Margin: Brussels Devils by 25.4
+Average Margin: Brussels Devils by 24.8
 
 <p float="left">
 <img src="plots/2026-12-12-BrusselsDevils_V_BohemiaRugbyWarriors_club_performances.png" width="32%" />
@@ -92,7 +92,7 @@ Average Margin: Brussels Devils by 25.4
 
 #### Delta V Lusitanos XV on 2026/12/13
 
-Average Margin: Lusitanos XV by 17.1
+Average Margin: Lusitanos XV by 17.7
 
 <p float="left">
 <img src="plots/2026-12-13-Delta_V_LusitanosXV_club_performances.png" width="32%" />
