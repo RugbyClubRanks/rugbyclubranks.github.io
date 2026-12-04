@@ -6,7 +6,7 @@ categories: rugby "European Rugby Champions Cup 26/27" match review
 ---
 ## Club Level Predictions
 
-The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Montpellier Herault to win by 6.46. Model confidence: LEAN (81% favorite win probability).
+The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Montpellier Herault to win by 6.3. Model confidence: LEAN (80% favorite win probability).
 
 Our Over/Under is 49.5 - and combined with the spread above, we have a predicted scoreline of 28 to 22
 

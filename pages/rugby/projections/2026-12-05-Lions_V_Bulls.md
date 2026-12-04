@@ -6,9 +6,9 @@ categories: rugby "United Rugby Championship 26/27" match review
 ---
 ## Club Level Predictions
 
-The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Bulls to win by 1.54. Model confidence: TOSS-UP (55% favorite win probability).
+The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Bulls to win by 1.26. Model confidence: TOSS-UP (53% favorite win probability).
 
-Our Over/Under is 48.5 - and combined with the spread above, we have a predicted scoreline of 23 to 25
+Our Over/Under is 48.5 - and combined with the spread above, we have a predicted scoreline of 24 to 25
 
 Each club has a rating and a rating deviation (similar to a Glicko rating), and expected performances can be generated. This allows for simulated matches and spreads like the ones below.
 ### Projected Performances - Club Model
@@ -31,7 +31,7 @@ Each club has a rating and a rating deviation (similar to a Glicko rating), and 
 
 ## Player Level Predictions
 
-The second set of predictions is based around the players themselves - each player gets a rating, and their contribution is weighted by their time on the field. The Lineup Model is currently predicting Bulls to win by 8.18 Model confidence: LEAN (80% favorite win probability).
+The second set of predictions is based around the players themselves - each player gets a rating, and their contribution is weighted by their time on the field. The Lineup Model is currently predicting Bulls to win by 8.02 Model confidence: LEAN (79% favorite win probability).
 ### Projected Performances - Lineup Model
 
 <p float="left">

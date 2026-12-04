@@ -6,7 +6,7 @@ categories: rugby "Pro D2 26/27" match projection
 ---
 ## Club Level Predictions
 
-Now that the game has been played, lets see how the club predictions did. I predicted Oyonnax to win by 2.05, and Oyonnax won by 23.0. That's an absolute error of 21.0 for the margin of victory, while my average absolute error has been 14.7 over the past six months. This prediction was more accurate than 24.6% of my recent predictions.
+Now that the game has been played, lets see how the club predictions did. I predicted Oyonnax to win by 2.04, and Oyonnax won by 23.0. That's an absolute error of 21.0 for the margin of victory, while my average absolute error has been 14.7 over the past six months. This prediction was more accurate than 24.6% of my recent predictions.
 
 For the Over/Under model, I predicted a total of 49.5 and we have an actual total of 35.0. That's an absolute error of 14.5 compared to a six month average of 14.2. This prediction was more accurate than 40.3% of my recent predictions.
 ### Projected Performances - Club Model
@@ -29,7 +29,7 @@ For the Over/Under model, I predicted a total of 49.5 and we have an actual tota
 
 ## Player Level Predictions
 
-With the Lineup Model, I predicted Dax to win by 0.23,  and Oyonnax won by 23.0. That's an absolute error of 23.2 for the margin of victory, while the average error as been 14.4 for the past six months. So this prediction was more accurate than 16.8% of my recent predictions.
+With the Lineup Model, I predicted Oyonnax to win by 0.02,  and Oyonnax won by 23.0. That's an absolute error of 23.0 for the margin of victory, while the average error as been 14.4 for the past six months. So this prediction was more accurate than 17.3% of my recent predictions.
 ### Projected Performances - Lineup Model
 
 <p float="left">

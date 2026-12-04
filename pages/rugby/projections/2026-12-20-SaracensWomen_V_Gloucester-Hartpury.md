@@ -6,7 +6,7 @@ categories: rugby "PWR 26/27" match review
 ---
 ## Club Level Predictions
 
-The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Saracens Women to win by 14.4. Model confidence: STRONG (92% favorite win probability).
+The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Saracens Women to win by 14.37. Model confidence: STRONG (92% favorite win probability).
 
 Our Over/Under is 44.5 - and combined with the spread above, we have a predicted scoreline of 29 to 15
 

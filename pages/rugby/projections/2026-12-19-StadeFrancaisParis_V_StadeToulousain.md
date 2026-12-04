@@ -6,7 +6,7 @@ categories: rugby "Top 14 26/27" match review
 ---
 ## Club Level Predictions
 
-The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Stade Francais Paris to win by 1.82. Model confidence: TOSS-UP (60% favorite win probability).
+The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Stade Francais Paris to win by 1.67. Model confidence: TOSS-UP (57% favorite win probability).
 
 Our Over/Under is 47.5 - and combined with the spread above, we have a predicted scoreline of 25 to 23
 
