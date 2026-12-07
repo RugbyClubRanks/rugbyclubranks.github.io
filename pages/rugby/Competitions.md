@@ -76,17 +76,17 @@ categories: rugby
 [2026](comp_files/Super_Rugby_Pacific_2026) - Prediction Accuracy: 75.9% 
 ### PWR
 
-[26/27](comp_files/PWR_2627) - Prediction Accuracy: 78.9% 
+[26/27](comp_files/PWR_2627) - Prediction Accuracy: 70.0% 
 
 [25/26](comp_files/PWR_2526) - Prediction Accuracy: 76.0% 
 ### Top 14
 
-[26/27](comp_files/Top_14_2627) - Prediction Accuracy: 79.2% 
+[26/27](comp_files/Top_14_2627) - Prediction Accuracy: 80.3% 
 
 [25/26](comp_files/Top_14_2526) - Prediction Accuracy: 75.8% 
 ### United Rugby Championship
 
-[26/27](comp_files/United_Rugby_Championship_2627) - Prediction Accuracy: 71.5% 
+[26/27](comp_files/United_Rugby_Championship_2627) - Prediction Accuracy: 76.4% 
 
 [25/26](comp_files/United_Rugby_Championship_2526) - Prediction Accuracy: 65.2% 
 ### Premiership Rugby Cup
@@ -96,7 +96,7 @@ categories: rugby
 [25/26](comp_files/Premiership_Rugby_Cup_2526) - Prediction Accuracy: 65.1% 
 ### Gallagher Premiership
 
-[26/27](comp_files/Gallagher_Premiership_2627) - Prediction Accuracy: 75.0% 
+[26/27](comp_files/Gallagher_Premiership_2627) - Prediction Accuracy: 72.8% 
 
 [25/26](comp_files/Gallagher_Premiership_2526) - Prediction Accuracy: 77.4% 
 ### Elite 1
@@ -111,7 +111,7 @@ categories: rugby
 [25/26](comp_files/Japan_Rugby_League_One_2526) - Prediction Accuracy: 71.2% 
 ### European Rugby Challenge Cup
 
-[26/27](comp_files/European_Rugby_Challenge_Cup_2627) - Prediction Accuracy: 74.2% 
+[26/27](comp_files/European_Rugby_Challenge_Cup_2627) - Prediction Accuracy: 74.8% 
 
 [25/26](comp_files/European_Rugby_Challenge_Cup_2526) - Prediction Accuracy: 72.5% 
 ### European Rugby Champions Cup
@@ -121,7 +121,7 @@ categories: rugby
 [25/26](comp_files/European_Rugby_Champions_Cup_2526) - Prediction Accuracy: 74.6% 
 ### Rugby Europe Super Cup
 
-[2026](comp_files/Rugby_Europe_Super_Cup_2026) - Prediction Accuracy: 78.6% 
+[2026](comp_files/Rugby_Europe_Super_Cup_2026) - Prediction Accuracy: 85.7% 
 ### Major League Rugby
 
 [2026](comp_files/Major_League_Rugby_2026) - Prediction Accuracy: 64.7% 
@@ -133,7 +133,7 @@ categories: rugby
 [25/26](comp_files/Japan_Rugby_League_One_D2_2526) - Prediction Accuracy: 64.8% 
 ### Nationale
 
-[26/27](comp_files/Nationale_2627) - Prediction Accuracy: 76.9% 
+[26/27](comp_files/Nationale_2627) - Prediction Accuracy: 75.3% 
 
 [25/26](comp_files/Nationale_2526) - Prediction Accuracy: 73.8% 
 ### Japan Rugby League One D3
@@ -143,12 +143,12 @@ categories: rugby
 [25/26](comp_files/Japan_Rugby_League_One_D3_2526) - Prediction Accuracy: 76.2% 
 ### Pro D2
 
-[26/27](comp_files/Pro_D2_2627) - Prediction Accuracy: 76.8% 
+[26/27](comp_files/Pro_D2_2627) - Prediction Accuracy: 79.3% 
 
 [25/26](comp_files/Pro_D2_2526) - Prediction Accuracy: 74.4% 
 ### RFU Championship
 
-[26/27](comp_files/RFU_Championship_2627) - Prediction Accuracy: 75.9% 
+[26/27](comp_files/RFU_Championship_2627) - Prediction Accuracy: 72.3% 
 
 [25/26](comp_files/RFU_Championship_2526) - Prediction Accuracy: 72.3% 
 ### NPC

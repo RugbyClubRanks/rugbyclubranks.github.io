@@ -1,6 +1,6 @@
 ---
 title: "Nations Championship 2026"
-date: 2026-12-04 6:00:00 -0500
+date: 2026-12-07 6:00:00 -0500
 categories: rugby model review projection
 layout: page
 aside:

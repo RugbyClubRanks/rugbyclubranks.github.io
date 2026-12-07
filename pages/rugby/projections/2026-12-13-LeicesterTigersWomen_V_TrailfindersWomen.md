@@ -6,7 +6,7 @@ categories: rugby "PWR 26/27" match review
 ---
 ## Club Level Predictions
 
-The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Trailfinders Women to win by 23.57. Model confidence: STRONG (97% favorite win probability).
+The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Trailfinders Women to win by 24.05. Model confidence: STRONG (98% favorite win probability).
 
 Our Over/Under is 47.5 - and combined with the spread above, we have a predicted scoreline of 12 to 36
 

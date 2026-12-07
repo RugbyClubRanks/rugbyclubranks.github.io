@@ -1,6 +1,6 @@
 ---
 title: "International Test Match 2026"
-date: 2026-12-04 6:00:00 -0500
+date: 2026-12-07 6:00:00 -0500
 categories: rugby model review projection
 layout: page
 aside:
@@ -22,7 +22,7 @@ aside:
 ### Week 8
 #### Peru V Cayman Islands on 2026/11/21
 
-Average Margin: Peru by 17.0
+Average Margin: Peru by 16.7
 
 <p float="left">
 <img src="plots/2026-11-21-Peru_V_CaymanIslands_club_performances.png" width="32%" />
