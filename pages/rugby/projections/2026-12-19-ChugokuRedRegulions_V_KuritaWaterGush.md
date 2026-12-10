@@ -6,7 +6,7 @@ categories: rugby "Japan Rugby League One D3 26/27" match review
 ---
 ## Club Level Predictions
 
-The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Kurita Water Gush to win by 4.17. Model confidence: TOSS-UP (62% favorite win probability).
+The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Kurita Water Gush to win by 4.18. Model confidence: TOSS-UP (64% favorite win probability).
 
 Our Over/Under is 53.5 - and combined with the spread above, we have a predicted scoreline of 25 to 29
 

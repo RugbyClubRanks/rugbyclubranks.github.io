@@ -45,9 +45,9 @@ Competition Accuracy: 57 of 77 (74.03%)
 
 Competition Error: 12.46 points per match
 
-Last Two Week Accuracy: 10 of 14 (71.43%)
+Last Two Week Accuracy: 5 of 7 (71.43%)
 
-Last Two Week Error: 12.35 points per match
+Last Two Week Error: 10.3 points per match
 
 [2026/12/05, 38.0 to 22.0 - Vannes V Bayonne, 38.0 to 22.0](reviews/2026-12-05-Vannes_V_Bayonne)
 
@@ -110,9 +110,9 @@ Competition Accuracy: 7 of 12 (58.33%)
 
 Competition Error: 20.61 points per match
 
-Last Two Week Accuracy: 6 of 8 (75.0%)
+Last Two Week Accuracy: 3 of 4 (75.0%)
 
-Last Two Week Error: 16.83 points per match
+Last Two Week Error: 16.85 points per match
 
 [2026/12/06, 57.0 to 40.0 - Loughborough Lightning V Exeter Chiefs Women, 57.0 to 40.0](reviews/2026-12-06-LoughboroughLightning_V_ExeterChiefsWomen)
 
@@ -153,9 +153,9 @@ Competition Accuracy: 76 of 105 (72.38%)
 
 Competition Error: 13.87 points per match
 
-Last Two Week Accuracy: 12 of 16 (75.0%)
+Last Two Week Accuracy: 5 of 8 (62.5%)
 
-Last Two Week Error: 19.51 points per match
+Last Two Week Error: 20.83 points per match
 
 [2026/12/04, 53.0 to 24.0 - USON Nevers V Dax, 53.0 to 24.0](reviews/2026-12-04-USONNevers_V_Dax)
 
@@ -192,7 +192,7 @@ Last Two Week Error: 11.79 points per match
 
 [2026/12/05, 19.0 to 55.0 - Bedford V Coventry, 19.0 to 55.0](reviews/2026-12-05-Bedford_V_Coventry)
 
-[2026/12/05, 17.0 to 19.0 - Cornish Pirates V Hartpury College, 17.0 to 19.0](reviews/2026-12-05-CornishPirates_V_HartpuryCollege)
+[2026/12/05, 17.0 to 19.0 - Cornish Pirates V Hartpury College RFC, 17.0 to 19.0](reviews/2026-12-05-CornishPirates_V_HartpuryCollege)
 
 [2026/12/04, 36.0 to 21.0 - Nottingham V Caldy, 36.0 to 21.0](reviews/2026-12-04-Nottingham_V_Caldy)
 

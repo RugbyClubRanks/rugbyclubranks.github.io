@@ -24,10 +24,6 @@ Competition Accuracy: 57 of 83 (68.67%)
 
 Competition Error: 15.03 points per match
 
-Last Two Week Accuracy: 5 of 5 (100.0%)
-
-Last Two Week Error: 14.56 points per match
-
 [2026/12/12 - Bobigny Feminin V Stade Bordelais Feminin](projections/2026-12-12-BobignyFeminin_V_StadeBordelaisFeminin)
 
 [2026/12/13 - Blagnac Feminin V Grenoble Amazones Feminin](projections/2026-12-13-BlagnacFeminin_V_GrenobleAmazonesFeminin)
@@ -55,21 +51,21 @@ Competition Accuracy: 57 of 77 (74.03%)
 
 Competition Error: 12.46 points per match
 
-Last Two Week Accuracy: 10 of 14 (71.43%)
+Last Two Week Accuracy: 5 of 7 (71.43%)
 
-Last Two Week Error: 12.35 points per match
-
-[2026/12/19 - La Rochelle V Castres Olympique](projections/2026-12-19-LaRochelle_V_CastresOlympique)
-
-[2026/12/19 - Bordeaux Begles V Pau](projections/2026-12-19-BordeauxBegles_V_Pau)
-
-[2026/12/19 - Bayonne V Perpignan](projections/2026-12-19-Bayonne_V_Perpignan)
-
-[2026/12/19 - Clermont Auvergne V Montpellier Herault](projections/2026-12-19-ClermontAuvergne_V_MontpellierHerault)
+Last Two Week Error: 10.3 points per match
 
 [2026/12/19 - Lyon V Toulon](projections/2026-12-19-Lyon_V_Toulon)
 
+[2026/12/19 - Clermont Auvergne V Montpellier Herault](projections/2026-12-19-ClermontAuvergne_V_MontpellierHerault)
+
+[2026/12/19 - Bayonne V Perpignan](projections/2026-12-19-Bayonne_V_Perpignan)
+
+[2026/12/19 - La Rochelle V Castres Olympique](projections/2026-12-19-LaRochelle_V_CastresOlympique)
+
 [2026/12/19 - Racing 92 V Vannes](projections/2026-12-19-Racing92_V_Vannes)
+
+[2026/12/19 - Stade Francais Paris V Stade Toulousain](projections/2026-12-19-StadeFrancaisParis_V_StadeToulousain)
 
 [2026/12/26 - Vannes V La Rochelle](projections/2026-12-26-Vannes_V_LaRochelle)
 
@@ -85,7 +81,7 @@ Last Two Week Error: 12.35 points per match
 
 [2026/12/26 - Castres Olympique V Bordeaux Begles](projections/2026-12-26-CastresOlympique_V_BordeauxBegles)
 
-[2026/12/19 - Stade Francais Paris V Stade Toulousain](projections/2026-12-19-StadeFrancaisParis_V_StadeToulousain)
+[2026/12/20 - Bordeaux Begles V Pau](projections/2026-12-20-BordeauxBegles_V_Pau)
 ### Rugby Europe Super Cup
 
 [In depth model review and projections for Rugby Europe Super Cup 2026](comp_files/Rugby_Europe_Super_Cup_2026)
@@ -111,9 +107,9 @@ Competition Accuracy: 7 of 12 (58.33%)
 
 Competition Error: 20.61 points per match
 
-Last Two Week Accuracy: 6 of 8 (75.0%)
+Last Two Week Accuracy: 3 of 4 (75.0%)
 
-Last Two Week Error: 16.83 points per match
+Last Two Week Error: 16.85 points per match
 
 [2026/12/28 - Harlequins Women V Loughborough Lightning](projections/2026-12-28-HarlequinsWomen_V_LoughboroughLightning)
 
@@ -331,11 +327,11 @@ Competition Accuracy: 76 of 105 (72.38%)
 
 Competition Error: 13.87 points per match
 
-Last Two Week Accuracy: 12 of 16 (75.0%)
+Last Two Week Accuracy: 5 of 8 (62.5%)
 
-Last Two Week Error: 19.51 points per match
+Last Two Week Error: 20.83 points per match
 
-[2026/12/18 - Dax V Grenoble](projections/2026-12-18-Dax_V_Grenoble)
+[2026/12/18 - Brive V Soyaux-Angouleme](projections/2026-12-18-Brive_V_Soyaux-Angouleme)
 
 [2026/12/18 - Valence Romans Drome Rugby V Agen](projections/2026-12-18-ValenceRomansDromeRugby_V_Agen)
 
@@ -345,11 +341,11 @@ Last Two Week Error: 19.51 points per match
 
 [2026/12/18 - Oyonnax V Colomiers](projections/2026-12-18-Oyonnax_V_Colomiers)
 
-[2026/12/18 - Brive V Soyaux-Angouleme](projections/2026-12-18-Brive_V_Soyaux-Angouleme)
-
 [2026/12/18 - Beziers V Biarritz Olympique](projections/2026-12-18-Beziers_V_BiarritzOlympique)
 
 [2026/12/18 - Aurillac V Narbonne](projections/2026-12-18-Aurillac_V_Narbonne)
+
+[2026/12/17 - Dax V Grenoble](projections/2026-12-17-Dax_V_Grenoble)
 
 [2026/12/11 - Valence Romans Drome Rugby V Narbonne](projections/2026-12-11-ValenceRomansDromeRugby_V_Narbonne)
 
@@ -359,9 +355,9 @@ Last Two Week Error: 19.51 points per match
 
 [2026/12/11 - Grenoble V USON Nevers](projections/2026-12-11-Grenoble_V_USONNevers)
 
-[2026/12/11 - Dax V Biarritz Olympique](projections/2026-12-11-Dax_V_BiarritzOlympique)
-
 [2026/12/11 - Colomiers V US Montauban](projections/2026-12-11-Colomiers_V_USMontauban)
+
+[2026/12/11 - Dax V Biarritz Olympique](projections/2026-12-11-Dax_V_BiarritzOlympique)
 
 [2026/12/11 - Agen V Aurillac](projections/2026-12-11-Agen_V_Aurillac)
 
@@ -435,9 +431,9 @@ Last Two Week Error: 11.79 points per match
 
 [2026/12/12 - Hanazono Kintetsu Liners V Red Hurricanes Osaka](projections/2026-12-12-HanazonoKintetsuLiners_V_RedHurricanesOsaka)
 
-[2026/12/20 - Kyuden Voltex V Hanazono Kintetsu Liners](projections/2026-12-20-KyudenVoltex_V_HanazonoKintetsuLiners)
-
 [2026/12/27 - Sayama Secom Rugguts V Green Rockets Tokatsu](projections/2026-12-27-SayamaSecomRugguts_V_GreenRocketsTokatsu)
+
+[2026/12/20 - Kyuden Voltex V Hanazono Kintetsu Liners](projections/2026-12-20-KyudenVoltex_V_HanazonoKintetsuLiners)
 ### Japan Rugby League One D3
 
 [In depth model review and projections for Japan Rugby League One D3 26/27](comp_files/Japan_Rugby_League_One_D3_2627)
@@ -446,15 +442,15 @@ Last Two Week Error: 11.79 points per match
 
 [2026/12/12 - Kurita Water Gush V Hino Red Dolphins](projections/2026-12-12-KuritaWaterGush_V_HinoRedDolphins)
 
-[2026/12/13 - LeRIRO Fukuoka V Yakult Levins Toda](projections/2026-12-13-LeRIROFukuoka_V_YakultLevinsToda)
-
-[2026/12/19 - Chugoku Red Regulions V Kurita Water Gush](projections/2026-12-19-ChugokuRedRegulions_V_KuritaWaterGush)
-
-[2026/12/20 - Maruwa Momotaro's Narita V Kamaishi Seawaves](projections/2026-12-20-MaruwaMomotaro'sNarita_V_KamaishiSeawaves)
+[2026/12/26 - Hino Red Dolphins V Maruwa Momotaro's Narita](projections/2026-12-26-HinoRedDolphins_V_MaruwaMomotaro'sNarita)
 
 [2026/12/20 - Yakult Levins Toda V Hino Red Dolphins](projections/2026-12-20-YakultLevinsToda_V_HinoRedDolphins)
 
-[2026/12/26 - Hino Red Dolphins V Maruwa Momotaro's Narita](projections/2026-12-26-HinoRedDolphins_V_MaruwaMomotaro'sNarita)
+[2026/12/20 - Maruwa Momotaro's Narita V Kamaishi Seawaves](projections/2026-12-20-MaruwaMomotaro'sNarita_V_KamaishiSeawaves)
+
+[2026/12/19 - Chugoku Red Regulions V Kurita Water Gush](projections/2026-12-19-ChugokuRedRegulions_V_KuritaWaterGush)
+
+[2026/12/13 - LeRIRO Fukuoka V Yakult Levins Toda](projections/2026-12-13-LeRIROFukuoka_V_YakultLevinsToda)
 ### Nationale
 
 [In depth model review and projections for Nationale 26/27](comp_files/Nationale_2627)
@@ -467,18 +463,20 @@ Last Two Week Accuracy: 2 of 6 (33.33%)
 
 Last Two Week Error: 8.02 points per match
 
-[2026/12/04 - Albi V Orleans](projections/2026-12-04-Albi_V_Orleans)
-
-[2026/12/11 - Albi V Carcassonne](projections/2026-12-11-Albi_V_Carcassonne)
-
 [2026/12/11 - Chambery V Rennes](projections/2026-12-11-Chambery_V_Rennes)
 
-[2026/12/11 - Massy V Perigueux](projections/2026-12-11-Massy_V_Perigueux)
+[2026/12/18 - Orleans V Albi](projections/2026-12-18-Orleans_V_Albi)
 
-[2026/12/11 - Rouen V Suresnes](projections/2026-12-11-Rouen_V_Suresnes)
-
-[2026/12/11 - US Bressane V Orleans](projections/2026-12-11-USBressane_V_Orleans)
+[2026/12/12 - Vienne V Mont-de-Marsan](projections/2026-12-12-Vienne_V_Mont-de-Marsan)
 
 [2026/12/12 - Marcq-en-Baroeul V Bourgoin-Jallieu](projections/2026-12-12-Marcq-en-Baroeul_V_Bourgoin-Jallieu)
 
-[2026/12/12 - Vienne V Mont-de-Marsan](projections/2026-12-12-Vienne_V_Mont-de-Marsan)
+[2026/12/11 - US Bressane V Orleans](projections/2026-12-11-USBressane_V_Orleans)
+
+[2026/12/11 - Rouen V Suresnes](projections/2026-12-11-Rouen_V_Suresnes)
+
+[2026/12/11 - Massy V Perigueux](projections/2026-12-11-Massy_V_Perigueux)
+
+[2026/12/11 - Albi V Carcassonne](projections/2026-12-11-Albi_V_Carcassonne)
+
+[2026/12/04 - Albi V Orleans](projections/2026-12-04-Albi_V_Orleans)

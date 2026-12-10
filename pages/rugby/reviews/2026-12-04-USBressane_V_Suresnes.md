@@ -6,9 +6,9 @@ categories: rugby "Nationale 26/27" match projection
 ---
 ## Club Level Predictions
 
-Now that the game has been played, lets see how the club predictions did. I predicted Suresnes to win by 2.19, and US Bressane won by 2.0. That's an absolute error of 4.2 for the margin of victory, while my average absolute error has been 14.7 over the past six months. This prediction was more accurate than 80.0% of my recent predictions.
+Now that the game has been played, lets see how the club predictions did. I predicted Suresnes to win by 2.52, and US Bressane won by 2.0. That's an absolute error of 4.5 for the margin of victory, while my average absolute error has been 14.7 over the past six months. This prediction was more accurate than 78.8% of my recent predictions.
 
-For the Over/Under model, I predicted a total of 41.5 and we have an actual total of 48.0. That's an absolute error of 6.5 compared to a six month average of 14.2. This prediction was more accurate than 70.7% of my recent predictions.
+For the Over/Under model, I predicted a total of 42.5 and we have an actual total of 48.0. That's an absolute error of 5.5 compared to a six month average of 14.2. This prediction was more accurate than 75.6% of my recent predictions.
 ### Projected Performances - Club Model
 
 <p float="left">
@@ -29,7 +29,7 @@ For the Over/Under model, I predicted a total of 41.5 and we have an actual tota
 
 ## Player Level Predictions
 
-With the Lineup Model, I predicted Suresnes to win by 6.84,  and US Bressane won by 2.0. That's an absolute error of 8.8 for the margin of victory, while the average error as been 14.4 for the past six months. So this prediction was more accurate than 49.0% of my recent predictions.
+With the Lineup Model, I predicted Suresnes to win by 5.72,  and US Bressane won by 2.0. That's an absolute error of 7.7 for the margin of victory, while the average error as been 14.5 for the past six months. So this prediction was more accurate than 52.9% of my recent predictions.
 ### Projected Performances - Lineup Model
 
 <p float="left">

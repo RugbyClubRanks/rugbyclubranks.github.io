@@ -6,7 +6,7 @@ categories: rugby "Japan Rugby League One D3 26/27" match review
 ---
 ## Club Level Predictions
 
-The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Kamaishi Seawaves to win by 19.98. Model confidence: STRONG (98% favorite win probability).
+The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Kamaishi Seawaves to win by 20.16. Model confidence: STRONG (97% favorite win probability).
 
 Our Over/Under is 52.5 - and combined with the spread above, we have a predicted scoreline of 36 to 16
 

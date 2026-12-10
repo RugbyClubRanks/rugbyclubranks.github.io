@@ -6,7 +6,7 @@ categories: rugby "United Rugby Championship 26/27" match review
 ---
 ## Club Level Predictions
 
-The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Dragons to win by 4.24. Model confidence: TOSS-UP (70% favorite win probability).
+The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Dragons to win by 3.68. Model confidence: TOSS-UP (66% favorite win probability).
 
 Our Over/Under is 45.5 - and combined with the spread above, we have a predicted scoreline of 25 to 21
 

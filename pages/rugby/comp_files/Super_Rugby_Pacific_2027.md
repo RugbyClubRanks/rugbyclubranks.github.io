@@ -1,6 +1,6 @@
 ---
 title: "Super Rugby Pacific 2027"
-date: 2026-12-07 6:00:00 -0500
+date: 2026-12-10 6:00:00 -0500
 categories: rugby model review projection
 layout: page
 aside:
@@ -14,16 +14,16 @@ aside:
 
 | Club                     |   To Play |   Projected Wins |   Projected Differential |   Projected Losing Bonus Points | Projected Try Bonus Points   |   Projected Competition Points |
 |:-------------------------|----------:|-----------------:|-------------------------:|--------------------------------:|:-----------------------------|-------------------------------:|
-| Hurricanes               |         4 |            3.169 |                   42.247 |                           0.463 |                              |                         13.291 |
-| Chiefs                   |         4 |            2.862 |                   31.546 |                           0.616 |                              |                         12.264 |
-| Brumbies                 |         4 |            2.598 |                   19.396 |                           0.697 |                              |                         11.357 |
-| Crusaders                |         4 |            2.515 |                   17.654 |                           0.78  |                              |                         11.088 |
-| Blues                    |         4 |            1.761 |                   -5.116 |                           0.869 |                              |                          8.203 |
-| Highlanders              |         4 |            1.615 |                   -8.665 |                           1.016 |                              |                          7.78  |
-| Fijian Drua              |         4 |            1.338 |                  -17.914 |                           0.922 |                              |                          6.516 |
-| Western Force            |         4 |            1.235 |                  -26.705 |                           0.766 |                              |                          5.93  |
-| New South Wales Waratahs |         4 |            1.207 |                  -26.674 |                           0.67  |                              |                          5.686 |
-| Queensland Reds          |         4 |            1.115 |                  -25.769 |                           0.895 |                              |                          5.579 |
+| Hurricanes               |         4 |            3.187 |                   42.473 |                           0.478 |                              |                         13.416 |
+| Chiefs                   |         4 |            2.863 |                   32.68  |                           0.603 |                              |                         12.303 |
+| Brumbies                 |         4 |            2.663 |                   20.751 |                           0.666 |                              |                         11.542 |
+| Crusaders                |         4 |            2.478 |                   16.974 |                           0.784 |                              |                         10.964 |
+| Blues                    |         4 |            1.751 |                   -5.314 |                           0.92  |                              |                          8.192 |
+| Highlanders              |         4 |            1.585 |                   -8.22  |                           1.016 |                              |                          7.632 |
+| Fijian Drua              |         4 |            1.4   |                  -17.391 |                           0.917 |                              |                          6.781 |
+| Western Force            |         4 |            1.226 |                  -27.643 |                           0.763 |                              |                          5.885 |
+| New South Wales Waratahs |         4 |            1.159 |                  -28.453 |                           0.718 |                              |                          5.548 |
+| Queensland Reds          |         4 |            1.09  |                  -25.857 |                           0.933 |                              |                          5.535 |
 
 
 
@@ -31,44 +31,24 @@ aside:
 
 | Club                     |   Played |   Wins |   Point Differential |   Losing Bonus Points | Try Bonus Points   |   Competition Points |
 |:-------------------------|---------:|-------:|---------------------:|----------------------:|:-------------------|---------------------:|
-| Hurricanes               |        4 |  3.169 |               42.247 |                 0.463 |                    |               13.291 |
-| Chiefs                   |        4 |  2.862 |               31.546 |                 0.616 |                    |               12.264 |
-| Brumbies                 |        4 |  2.598 |               19.396 |                 0.697 |                    |               11.357 |
-| Crusaders                |        4 |  2.515 |               17.654 |                 0.78  |                    |               11.088 |
-| Blues                    |        4 |  1.761 |               -5.116 |                 0.869 |                    |                8.203 |
-| Highlanders              |        4 |  1.615 |               -8.665 |                 1.016 |                    |                7.78  |
-| Fijian Drua              |        4 |  1.338 |              -17.914 |                 0.922 |                    |                6.516 |
-| Western Force            |        4 |  1.235 |              -26.705 |                 0.766 |                    |                5.93  |
-| New South Wales Waratahs |        4 |  1.207 |              -26.674 |                 0.67  |                    |                5.686 |
-| Queensland Reds          |        4 |  1.115 |              -25.769 |                 0.895 |                    |                5.579 |
+| Hurricanes               |        4 |  3.187 |               42.473 |                 0.478 |                    |               13.416 |
+| Chiefs                   |        4 |  2.863 |               32.68  |                 0.603 |                    |               12.303 |
+| Brumbies                 |        4 |  2.663 |               20.751 |                 0.666 |                    |               11.542 |
+| Crusaders                |        4 |  2.478 |               16.974 |                 0.784 |                    |               10.964 |
+| Blues                    |        4 |  1.751 |               -5.314 |                 0.92  |                    |                8.192 |
+| Highlanders              |        4 |  1.585 |               -8.22  |                 1.016 |                    |                7.632 |
+| Fijian Drua              |        4 |  1.4   |              -17.391 |                 0.917 |                    |                6.781 |
+| Western Force            |        4 |  1.226 |              -27.643 |                 0.763 |                    |                5.885 |
+| New South Wales Waratahs |        4 |  1.159 |              -28.453 |                 0.718 |                    |                5.548 |
+| Queensland Reds          |        4 |  1.09  |              -25.857 |                 0.933 |                    |                5.535 |
 
 
 
 ## Future Predictions
 ### Week 1
-#### Brumbies V New South Wales Waratahs on 2027/02/12
-
-Average Margin: Brumbies by 6.0
-
-<p float="left">
-<img src="plots/2027-02-12-Brumbies_V_NewSouthWalesWaratahs_club_performances.png" width="32%" />
-<img src="plots/2027-02-12-Brumbies_V_NewSouthWalesWaratahs_club_resultbar.png" width="32%" />
-<img src="plots/2027-02-12-Brumbies_V_NewSouthWalesWaratahs_club_spreads.png" width="32%" />
-</p>
-
-#### Crusaders V Queensland Reds on 2027/02/12
-
-Average Margin: Crusaders by 13.2
-
-<p float="left">
-<img src="plots/2027-02-12-Crusaders_V_QueenslandReds_club_performances.png" width="32%" />
-<img src="plots/2027-02-12-Crusaders_V_QueenslandReds_club_resultbar.png" width="32%" />
-<img src="plots/2027-02-12-Crusaders_V_QueenslandReds_club_spreads.png" width="32%" />
-</p>
-
 #### Fijian Drua V Highlanders on 2027/02/12
 
-Average Margin: Fijian Drua by 2.5
+Average Margin: Fijian Drua by 2.7
 
 <p float="left">
 <img src="plots/2027-02-12-FijianDrua_V_Highlanders_club_performances.png" width="32%" />
@@ -76,19 +56,29 @@ Average Margin: Fijian Drua by 2.5
 <img src="plots/2027-02-12-FijianDrua_V_Highlanders_club_spreads.png" width="32%" />
 </p>
 
-#### Blues V Hurricanes on 2027/02/13
+#### Crusaders V Queensland Reds on 2027/02/12
 
-Average Margin: Hurricanes by 9.0
+Average Margin: Crusaders by 13.6
 
 <p float="left">
-<img src="plots/2027-02-13-Blues_V_Hurricanes_club_performances.png" width="32%" />
-<img src="plots/2027-02-13-Blues_V_Hurricanes_club_resultbar.png" width="32%" />
-<img src="plots/2027-02-13-Blues_V_Hurricanes_club_spreads.png" width="32%" />
+<img src="plots/2027-02-12-Crusaders_V_QueenslandReds_club_performances.png" width="32%" />
+<img src="plots/2027-02-12-Crusaders_V_QueenslandReds_club_resultbar.png" width="32%" />
+<img src="plots/2027-02-12-Crusaders_V_QueenslandReds_club_spreads.png" width="32%" />
+</p>
+
+#### Brumbies V New South Wales Waratahs on 2027/02/12
+
+Average Margin: Brumbies by 5.9
+
+<p float="left">
+<img src="plots/2027-02-12-Brumbies_V_NewSouthWalesWaratahs_club_performances.png" width="32%" />
+<img src="plots/2027-02-12-Brumbies_V_NewSouthWalesWaratahs_club_resultbar.png" width="32%" />
+<img src="plots/2027-02-12-Brumbies_V_NewSouthWalesWaratahs_club_spreads.png" width="32%" />
 </p>
 
 #### Western Force V Chiefs on 2027/02/13
 
-Average Margin: Chiefs by 9.4
+Average Margin: Chiefs by 9.5
 
 <p float="left">
 <img src="plots/2027-02-13-WesternForce_V_Chiefs_club_performances.png" width="32%" />
@@ -96,10 +86,20 @@ Average Margin: Chiefs by 9.4
 <img src="plots/2027-02-13-WesternForce_V_Chiefs_club_spreads.png" width="32%" />
 </p>
 
+#### Blues V Hurricanes on 2027/02/13
+
+Average Margin: Hurricanes by 8.9
+
+<p float="left">
+<img src="plots/2027-02-13-Blues_V_Hurricanes_club_performances.png" width="32%" />
+<img src="plots/2027-02-13-Blues_V_Hurricanes_club_resultbar.png" width="32%" />
+<img src="plots/2027-02-13-Blues_V_Hurricanes_club_spreads.png" width="32%" />
+</p>
+
 ### Week 2
 #### Western Force V Brumbies on 2027/02/19
 
-Average Margin: Western Force by 3.7
+Average Margin: Western Force by 2.5
 
 <p float="left">
 <img src="plots/2027-02-19-WesternForce_V_Brumbies_club_performances.png" width="32%" />
@@ -109,7 +109,7 @@ Average Margin: Western Force by 3.7
 
 #### Crusaders V Hurricanes on 2027/02/19
 
-Average Margin: Hurricanes by 1.1
+Average Margin: Hurricanes by 1.5
 
 <p float="left">
 <img src="plots/2027-02-19-Crusaders_V_Hurricanes_club_performances.png" width="32%" />
@@ -119,7 +119,7 @@ Average Margin: Hurricanes by 1.1
 
 #### Highlanders V Blues on 2027/02/20
 
-Average Margin: Blues by 1.4
+Average Margin: Blues by 1.0
 
 <p float="left">
 <img src="plots/2027-02-20-Highlanders_V_Blues_club_performances.png" width="32%" />
@@ -129,7 +129,7 @@ Average Margin: Blues by 1.4
 
 #### New South Wales Waratahs V Fijian Drua on 2027/02/20
 
-Average Margin: New South Wales Waratahs by 9.4
+Average Margin: New South Wales Waratahs by 8.9
 
 <p float="left">
 <img src="plots/2027-02-20-NewSouthWalesWaratahs_V_FijianDrua_club_performances.png" width="32%" />
@@ -139,7 +139,7 @@ Average Margin: New South Wales Waratahs by 9.4
 
 #### Queensland Reds V Chiefs on 2027/02/21
 
-Average Margin: Chiefs by 7.4
+Average Margin: Chiefs by 6.5
 
 <p float="left">
 <img src="plots/2027-02-21-QueenslandReds_V_Chiefs_club_performances.png" width="32%" />
@@ -148,19 +148,9 @@ Average Margin: Chiefs by 7.4
 </p>
 
 ### Week 3
-#### Hurricanes V Western Force on 2027/02/26
-
-Average Margin: Hurricanes by 19.6
-
-<p float="left">
-<img src="plots/2027-02-26-Hurricanes_V_WesternForce_club_performances.png" width="32%" />
-<img src="plots/2027-02-26-Hurricanes_V_WesternForce_club_resultbar.png" width="32%" />
-<img src="plots/2027-02-26-Hurricanes_V_WesternForce_club_spreads.png" width="32%" />
-</p>
-
 #### Fijian Drua V Queensland Reds on 2027/02/26
 
-Average Margin: Queensland Reds by 0.2
+Average Margin: Fijian Drua by 0.1
 
 <p float="left">
 <img src="plots/2027-02-26-FijianDrua_V_QueenslandReds_club_performances.png" width="32%" />
@@ -168,19 +158,19 @@ Average Margin: Queensland Reds by 0.2
 <img src="plots/2027-02-26-FijianDrua_V_QueenslandReds_club_spreads.png" width="32%" />
 </p>
 
-#### Blues V Crusaders on 2027/02/27
+#### Hurricanes V Western Force on 2027/02/26
 
-Average Margin: Crusaders by 2.8
+Average Margin: Hurricanes by 19.2
 
 <p float="left">
-<img src="plots/2027-02-27-Blues_V_Crusaders_club_performances.png" width="32%" />
-<img src="plots/2027-02-27-Blues_V_Crusaders_club_resultbar.png" width="32%" />
-<img src="plots/2027-02-27-Blues_V_Crusaders_club_spreads.png" width="32%" />
+<img src="plots/2027-02-26-Hurricanes_V_WesternForce_club_performances.png" width="32%" />
+<img src="plots/2027-02-26-Hurricanes_V_WesternForce_club_resultbar.png" width="32%" />
+<img src="plots/2027-02-26-Hurricanes_V_WesternForce_club_spreads.png" width="32%" />
 </p>
 
 #### Chiefs V New South Wales Waratahs on 2027/02/27
 
-Average Margin: Chiefs by 17.5
+Average Margin: Chiefs by 18.5
 
 <p float="left">
 <img src="plots/2027-02-27-Chiefs_V_NewSouthWalesWaratahs_club_performances.png" width="32%" />
@@ -190,7 +180,7 @@ Average Margin: Chiefs by 17.5
 
 #### Brumbies V Highlanders on 2027/02/27
 
-Average Margin: Brumbies by 6.2
+Average Margin: Brumbies by 6.1
 
 <p float="left">
 <img src="plots/2027-02-27-Brumbies_V_Highlanders_club_performances.png" width="32%" />
@@ -198,10 +188,20 @@ Average Margin: Brumbies by 6.2
 <img src="plots/2027-02-27-Brumbies_V_Highlanders_club_spreads.png" width="32%" />
 </p>
 
+#### Blues V Crusaders on 2027/02/27
+
+Average Margin: Crusaders by 3.0
+
+<p float="left">
+<img src="plots/2027-02-27-Blues_V_Crusaders_club_performances.png" width="32%" />
+<img src="plots/2027-02-27-Blues_V_Crusaders_club_resultbar.png" width="32%" />
+<img src="plots/2027-02-27-Blues_V_Crusaders_club_spreads.png" width="32%" />
+</p>
+
 ### Week 4
 #### Blues V Queensland Reds on 2027/03/05
 
-Average Margin: Blues by 5.3
+Average Margin: Blues by 5.7
 
 <p float="left">
 <img src="plots/2027-03-05-Blues_V_QueenslandReds_club_performances.png" width="32%" />
@@ -211,7 +211,7 @@ Average Margin: Blues by 5.3
 
 #### New South Wales Waratahs V Hurricanes on 2027/03/05
 
-Average Margin: Hurricanes by 12.6
+Average Margin: Hurricanes by 12.9
 
 <p float="left">
 <img src="plots/2027-03-05-NewSouthWalesWaratahs_V_Hurricanes_club_performances.png" width="32%" />
@@ -221,7 +221,7 @@ Average Margin: Hurricanes by 12.6
 
 #### Highlanders V Western Force on 2027/03/05
 
-Average Margin: Highlanders by 1.5
+Average Margin: Highlanders by 1.6
 
 <p float="left">
 <img src="plots/2027-03-05-Highlanders_V_WesternForce_club_performances.png" width="32%" />
@@ -231,7 +231,7 @@ Average Margin: Highlanders by 1.5
 
 #### Crusaders V Chiefs on 2027/03/06
 
-Average Margin: Crusaders by 2.7
+Average Margin: Crusaders by 1.8
 
 <p float="left">
 <img src="plots/2027-03-06-Crusaders_V_Chiefs_club_performances.png" width="32%" />
@@ -241,7 +241,7 @@ Average Margin: Crusaders by 2.7
 
 #### Brumbies V Fijian Drua on 2027/03/06
 
-Average Margin: Brumbies by 10.8
+Average Margin: Brumbies by 11.3
 
 <p float="left">
 <img src="plots/2027-03-06-Brumbies_V_FijianDrua_club_performances.png" width="32%" />

@@ -6,7 +6,7 @@ categories: rugby "United Rugby Championship 26/27" match review
 ---
 ## Club Level Predictions
 
-The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Sharks to win by 4.77. Model confidence: LEAN (74% favorite win probability).
+The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Sharks to win by 4.58. Model confidence: LEAN (71% favorite win probability).
 
 Our Over/Under is 45.5 - and combined with the spread above, we have a predicted scoreline of 25 to 20
 

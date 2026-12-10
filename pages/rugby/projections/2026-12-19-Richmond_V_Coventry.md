@@ -6,7 +6,7 @@ categories: rugby "RFU Championship 26/27" match review
 ---
 ## Club Level Predictions
 
-The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Coventry to win by 13.9. Model confidence: STRONG (97% favorite win probability).
+The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Coventry to win by 13.61. Model confidence: STRONG (95% favorite win probability).
 
 Our Over/Under is 50.5 - and combined with the spread above, we have a predicted scoreline of 18 to 32
 
