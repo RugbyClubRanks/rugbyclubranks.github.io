@@ -1,6 +1,6 @@
 ---
 title: "Nations Cup 2026"
-date: 2026-12-10 6:00:00 -0500
+date: 2026-12-11 6:00:00 -0500
 categories: rugby model review projection
 layout: page
 aside:
@@ -42,12 +42,12 @@ aside:
 
 | Club                     |   To Play |   Projected Wins |   Projected Differential |   Projected Losing Bonus Points |   Projected Try Bonus Points |   Projected Competition Points |
 |:-------------------------|----------:|-----------------:|-------------------------:|--------------------------------:|-----------------------------:|-------------------------------:|
-| United States of America |         1 |            0.677 |                    6.924 |                           0.145 |                            1 |                          3.903 |
-| Samoa                    |         1 |            0.419 |                   -2.695 |                           0.176 |                            1 |                          2.906 |
-| Tonga                    |         1 |            0.395 |                   -2.458 |                           0.212 |                            1 |                          2.842 |
-| Uruguay                  |         2 |            0.316 |                  -23.987 |                           0.355 |                              |                          1.703 |
-| Chile                    |         1 |            0.252 |                   -7.63  |                           0.213 |                              |                          1.279 |
-| Canada                   |         1 |            0.024 |                  -23.001 |                           0.061 |                              |                          0.161 |
+| United States of America |         1 |            0.687 |                    7.013 |                           0.15  |                            1 |                          3.952 |
+| Tonga                    |         1 |            0.408 |                   -2.716 |                           0.21  |                            1 |                          2.916 |
+| Samoa                    |         1 |            0.405 |                   -2.981 |                           0.188 |                            1 |                          2.862 |
+| Uruguay                  |         2 |            0.3   |                  -24.949 |                           0.359 |                              |                          1.633 |
+| Chile                    |         1 |            0.255 |                   -7.738 |                           0.194 |                              |                          1.266 |
+| Canada                   |         1 |            0.018 |                  -23.685 |                           0.052 |                              |                          0.136 |
 
 
 
@@ -55,12 +55,12 @@ aside:
 
 | Club      |   To Play |   Projected Wins |   Projected Differential |   Projected Losing Bonus Points |   Projected Try Bonus Points |   Projected Competition Points |
 |:----------|----------:|-----------------:|-------------------------:|--------------------------------:|-----------------------------:|-------------------------------:|
-| Portugal  |         2 |            1.566 |                   20.785 |                           0.228 |                            1 |                          7.592 |
-| Georgia   |         1 |            0.974 |                   23.001 |                           0.019 |                            1 |                          4.919 |
-| Romania   |         1 |            0.58  |                    2.458 |                           0.174 |                            1 |                          3.544 |
-| Spain     |         1 |            0.795 |                   10.832 |                           0.104 |                              |                          3.326 |
-| Zimbabwe  |         1 |            0.554 |                    2.695 |                           0.184 |                              |                          2.454 |
-| Hong Kong |         1 |            0.298 |                   -6.924 |                           0.191 |                              |                          1.433 |
+| Portugal  |         2 |            1.57  |                   21.533 |                           0.225 |                            1 |                          7.599 |
+| Georgia   |         1 |            0.976 |                   23.685 |                           0.016 |                            1 |                          4.932 |
+| Romania   |         1 |            0.555 |                    2.716 |                           0.209 |                            1 |                          3.503 |
+| Spain     |         1 |            0.812 |                   11.154 |                           0.101 |                              |                          3.381 |
+| Zimbabwe  |         1 |            0.568 |                    2.981 |                           0.14  |                              |                          2.466 |
+| Hong Kong |         1 |            0.286 |                   -7.013 |                           0.197 |                              |                          1.395 |
 
 
 
@@ -69,12 +69,12 @@ aside:
 
 | Club                     |   Played |   Wins |   Point Differential |   Losing Bonus Points |   Try Bonus Points |   Competition Points |
 |:-------------------------|---------:|-------:|---------------------:|----------------------:|-------------------:|---------------------:|
-| United States of America |        7 |  5.677 |               33.924 |                 0.145 |                  5 |               27.903 |
-| Samoa                    |        7 |  4.419 |              157.305 |                 1.176 |                  5 |               23.906 |
-| Tonga                    |        7 |  3.395 |                7.542 |                 1.212 |                  5 |               19.842 |
-| Chile                    |        7 |  4.252 |               -7.63  |                 0.213 |                  2 |               19.279 |
-| Canada                   |        7 |  3.024 |              -66.001 |                 0.061 |                  2 |               16.161 |
-| Uruguay                  |        7 |  1.316 |              -33.987 |                 3.355 |                  3 |               13.703 |
+| United States of America |        7 |  5.687 |               34.013 |                 0.15  |                  5 |               27.952 |
+| Samoa                    |        7 |  4.405 |              157.019 |                 1.188 |                  5 |               23.862 |
+| Tonga                    |        7 |  3.408 |                7.284 |                 1.21  |                  5 |               19.916 |
+| Chile                    |        7 |  4.255 |               -7.738 |                 0.194 |                  2 |               19.266 |
+| Canada                   |        7 |  3.018 |              -66.685 |                 0.052 |                  2 |               16.136 |
+| Uruguay                  |        7 |  1.3   |              -34.949 |                 3.359 |                  3 |               13.633 |
 
 
 
@@ -82,12 +82,12 @@ aside:
 
 | Club      |   Played |   Wins |   Point Differential |   Losing Bonus Points |   Try Bonus Points |   Competition Points |
 |:----------|---------:|-------:|---------------------:|----------------------:|-------------------:|---------------------:|
-| Georgia   |        7 |  6.974 |              175.001 |                 0.019 |                  5 |               32.919 |
-| Portugal  |        7 |  4.566 |               37.785 |                 1.228 |                  5 |               24.592 |
-| Spain     |        7 |  2.795 |              -50.168 |                 2.104 |                  2 |               17.326 |
-| Romania   |        7 |  1.58  |              -48.542 |                 2.174 |                  6 |               16.544 |
-| Hong Kong |        7 |  1.298 |             -131.924 |                 1.191 |                  1 |                7.433 |
-| Zimbabwe  |        7 |  0.554 |              -73.305 |                 3.184 |                  1 |                6.454 |
+| Georgia   |        7 |  6.976 |              175.685 |                 0.016 |                  5 |               32.932 |
+| Portugal  |        7 |  4.57  |               38.533 |                 1.225 |                  5 |               24.599 |
+| Spain     |        7 |  2.812 |              -49.846 |                 2.101 |                  2 |               17.381 |
+| Romania   |        7 |  1.555 |              -48.284 |                 2.209 |                  6 |               16.503 |
+| Hong Kong |        7 |  1.286 |             -132.013 |                 1.197 |                  1 |                7.395 |
+| Zimbabwe  |        7 |  0.568 |              -73.019 |                 3.14  |                  1 |                6.466 |
 
 
 
@@ -95,16 +95,36 @@ aside:
 
 | Model | Percent Correct Predictions | Spread Error |
 | ------ | ------ | ------ |
-| Club Level | 59.5% | 13.6 |
+| Club Level | 59.5% | 13.5 |
 | Player Level: Lineup | nan% | nan |
 | Player Level: Minutes | nan% | nan |
 
 
 ## Future Predictions
 ### Week 7
+#### Portugal V Chile on 2026/11/14
+
+Average Margin: Portugal by 7.7
+
+<p float="left">
+<img src="plots/2026-11-14-Portugal_V_Chile_club_performances.png" width="32%" />
+<img src="plots/2026-11-14-Portugal_V_Chile_club_resultbar.png" width="32%" />
+<img src="plots/2026-11-14-Portugal_V_Chile_club_spreads.png" width="32%" />
+</p>
+
+#### Hong Kong V United States of America on 2026/11/14
+
+Average Margin: United States of America by 7.0
+
+<p float="left">
+<img src="plots/2026-11-14-HongKong_V_UnitedStatesofAmerica_club_performances.png" width="32%" />
+<img src="plots/2026-11-14-HongKong_V_UnitedStatesofAmerica_club_resultbar.png" width="32%" />
+<img src="plots/2026-11-14-HongKong_V_UnitedStatesofAmerica_club_spreads.png" width="32%" />
+</p>
+
 #### Zimbabwe V Samoa on 2026/11/14
 
-Average Margin: Zimbabwe by 2.7
+Average Margin: Zimbabwe by 3.0
 
 <p float="left">
 <img src="plots/2026-11-14-Zimbabwe_V_Samoa_club_performances.png" width="32%" />
@@ -114,7 +134,7 @@ Average Margin: Zimbabwe by 2.7
 
 #### Georgia V Canada on 2026/11/14
 
-Average Margin: Georgia by 23.0
+Average Margin: Georgia by 23.7
 
 <p float="left">
 <img src="plots/2026-11-14-Georgia_V_Canada_club_performances.png" width="32%" />
@@ -124,7 +144,7 @@ Average Margin: Georgia by 23.0
 
 #### Spain V Uruguay on 2026/11/14
 
-Average Margin: Spain by 10.8
+Average Margin: Spain by 11.2
 
 <p float="left">
 <img src="plots/2026-11-14-Spain_V_Uruguay_club_performances.png" width="32%" />
@@ -134,7 +154,7 @@ Average Margin: Spain by 10.8
 
 #### Romania V Tonga on 2026/11/14
 
-Average Margin: Romania by 2.5
+Average Margin: Romania by 2.7
 
 <p float="left">
 <img src="plots/2026-11-14-Romania_V_Tonga_club_performances.png" width="32%" />
@@ -142,30 +162,10 @@ Average Margin: Romania by 2.5
 <img src="plots/2026-11-14-Romania_V_Tonga_club_spreads.png" width="32%" />
 </p>
 
-#### Hong Kong V United States of America on 2026/11/14
-
-Average Margin: United States of America by 6.9
-
-<p float="left">
-<img src="plots/2026-11-14-HongKong_V_UnitedStatesofAmerica_club_performances.png" width="32%" />
-<img src="plots/2026-11-14-HongKong_V_UnitedStatesofAmerica_club_resultbar.png" width="32%" />
-<img src="plots/2026-11-14-HongKong_V_UnitedStatesofAmerica_club_spreads.png" width="32%" />
-</p>
-
-#### Portugal V Chile on 2026/11/14
-
-Average Margin: Portugal by 7.6
-
-<p float="left">
-<img src="plots/2026-11-14-Portugal_V_Chile_club_performances.png" width="32%" />
-<img src="plots/2026-11-14-Portugal_V_Chile_club_resultbar.png" width="32%" />
-<img src="plots/2026-11-14-Portugal_V_Chile_club_spreads.png" width="32%" />
-</p>
-
 ### Week 8
 #### Portugal V Uruguay on 2026/11/21
 
-Average Margin: Portugal by 13.2
+Average Margin: Portugal by 13.8
 
 <p float="left">
 <img src="plots/2026-11-21-Portugal_V_Uruguay_club_performances.png" width="32%" />

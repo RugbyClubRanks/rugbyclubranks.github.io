@@ -6,7 +6,7 @@ categories: rugby "United Rugby Championship 26/27" match review
 ---
 ## Club Level Predictions
 
-The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Ospreys to win by 6.93. Model confidence: LEAN (81% favorite win probability).
+The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Ospreys to win by 7.28. Model confidence: LEAN (82% favorite win probability).
 
 Our Over/Under is 44.5 - and combined with the spread above, we have a predicted scoreline of 26 to 19
 

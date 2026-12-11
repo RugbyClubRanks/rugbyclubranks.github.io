@@ -6,7 +6,7 @@ categories: rugby "Elite 1 2026" match review
 ---
 ## Club Level Predictions
 
-The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Romagnat Feminin to win by 12.28. Model confidence: LEAN (78% favorite win probability).
+The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Romagnat Feminin to win by 12.04. Model confidence: LEAN (78% favorite win probability).
 
 Our Over/Under is 48.5 - and combined with the spread above, we have a predicted scoreline of 30 to 18
 

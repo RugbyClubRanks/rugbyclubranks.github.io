@@ -145,33 +145,6 @@ Last Two Week Error: 8.02 points per match
 [2026/12/05, 13.0 to 20.0 - Rennes V Mont-de-Marsan, 13.0 to 20.0](reviews/2026-12-05-Rennes_V_Mont-de-Marsan)
 
 [2026/12/04, 8.0 to 20.0 - Rouen V Bourgoin-Jallieu, 8.0 to 20.0](reviews/2026-12-04-Rouen_V_Bourgoin-Jallieu)
-### Pro D2
-
-[In depth model review and projections for Pro D2 26/27](comp_files/Pro_D2_2627)
-
-Competition Accuracy: 76 of 105 (72.38%)
-
-Competition Error: 13.87 points per match
-
-Last Two Week Accuracy: 5 of 8 (62.5%)
-
-Last Two Week Error: 20.83 points per match
-
-[2026/12/04, 53.0 to 24.0 - USON Nevers V Dax, 53.0 to 24.0](reviews/2026-12-04-USONNevers_V_Dax)
-
-[2026/12/04, 8.0 to 17.0 - Beziers V Brive, 8.0 to 17.0](reviews/2026-12-04-Beziers_V_Brive)
-
-[2026/12/04, 61.0 to 5.0 - Oyonnax V Grenoble, 61.0 to 5.0](reviews/2026-12-04-Oyonnax_V_Grenoble)
-
-[2026/12/04, 51.0 to 17.0 - Aurillac V Soyaux-Angouleme, 51.0 to 17.0](reviews/2026-12-04-Aurillac_V_Soyaux-Angouleme)
-
-[2026/12/04, 40.0 to 33.0 - US Montauban V Valence Romans Drome Rugby, 40.0 to 33.0](reviews/2026-12-04-USMontauban_V_ValenceRomansDromeRugby)
-
-[2026/12/04, 39.0 to 34.0 - Nice V Colomiers, 39.0 to 34.0](reviews/2026-12-04-Nice_V_Colomiers)
-
-[2026/12/04, 21.0 to 46.0 - Narbonne V Agen, 21.0 to 46.0](reviews/2026-12-04-Narbonne_V_Agen)
-
-[2026/12/03, 36.0 to 13.0 - Biarritz Olympique V Provence Rugby, 36.0 to 13.0](reviews/2026-12-03-BiarritzOlympique_V_ProvenceRugby)
 ### RFU Championship
 
 [In depth model review and projections for RFU Championship 26/27](comp_files/RFU_Championship_2627)
@@ -197,3 +170,32 @@ Last Two Week Error: 11.79 points per match
 [2026/12/04, 36.0 to 21.0 - Nottingham V Caldy, 36.0 to 21.0](reviews/2026-12-04-Nottingham_V_Caldy)
 
 [2026/12/06, 21.0 to 12.0 - Chinnor V Ampthill, 21.0 to 12.0](reviews/2026-12-06-Chinnor_V_Ampthill)
+### Pro D2
+
+[In depth model review and projections for Pro D2 26/27](comp_files/Pro_D2_2627)
+
+Competition Accuracy: 77 of 106 (72.64%)
+
+Competition Error: 13.92 points per match
+
+Last Two Week Accuracy: 6 of 9 (66.67%)
+
+Last Two Week Error: 20.7 points per match
+
+[2026/12/10, 48.0 to 20.0 - Provence Rugby V Brive, 48.0 to 20.0](reviews/2026-12-10-ProvenceRugby_V_Brive)
+
+[2026/12/04, 8.0 to 17.0 - Beziers V Brive, 8.0 to 17.0](reviews/2026-12-04-Beziers_V_Brive)
+
+[2026/12/04, 61.0 to 5.0 - Oyonnax V Grenoble, 61.0 to 5.0](reviews/2026-12-04-Oyonnax_V_Grenoble)
+
+[2026/12/04, 53.0 to 24.0 - USON Nevers V Dax, 53.0 to 24.0](reviews/2026-12-04-USONNevers_V_Dax)
+
+[2026/12/04, 51.0 to 17.0 - Aurillac V Soyaux-Angouleme, 51.0 to 17.0](reviews/2026-12-04-Aurillac_V_Soyaux-Angouleme)
+
+[2026/12/04, 40.0 to 33.0 - US Montauban V Valence Romans Drome Rugby, 40.0 to 33.0](reviews/2026-12-04-USMontauban_V_ValenceRomansDromeRugby)
+
+[2026/12/04, 39.0 to 34.0 - Nice V Colomiers, 39.0 to 34.0](reviews/2026-12-04-Nice_V_Colomiers)
+
+[2026/12/04, 21.0 to 46.0 - Narbonne V Agen, 21.0 to 46.0](reviews/2026-12-04-Narbonne_V_Agen)
+
+[2026/12/03, 36.0 to 13.0 - Biarritz Olympique V Provence Rugby, 36.0 to 13.0](reviews/2026-12-03-BiarritzOlympique_V_ProvenceRugby)

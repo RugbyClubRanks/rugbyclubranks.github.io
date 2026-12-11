@@ -6,7 +6,7 @@ categories: rugby "Pro D2 26/27" match projection
 ---
 ## Club Level Predictions
 
-Now that the game has been played, lets see how the club predictions did. I predicted Brive to win by 4.06, and Brive won by 9.0. That's an absolute error of 4.9 for the margin of victory, while my average absolute error has been 14.7 over the past six months. This prediction was more accurate than 76.8% of my recent predictions.
+Now that the game has been played, lets see how the club predictions did. I predicted Brive to win by 4.08, and Brive won by 9.0. That's an absolute error of 4.9 for the margin of victory, while my average absolute error has been 14.7 over the past six months. This prediction was more accurate than 76.8% of my recent predictions.
 
 For the Over/Under model, I predicted a total of 48.5 and we have an actual total of 25.0. That's an absolute error of 23.5 compared to a six month average of 14.2. This prediction was more accurate than 18.2% of my recent predictions.
 ### Projected Performances - Club Model
@@ -29,7 +29,7 @@ For the Over/Under model, I predicted a total of 48.5 and we have an actual tota
 
 ## Player Level Predictions
 
-With the Lineup Model, I predicted Brive to win by 10.46,  and Brive won by 9.0. That's an absolute error of 1.5 for the margin of victory, while the average error as been 14.5 for the past six months. So this prediction was more accurate than 76.9% of my recent predictions.
+With the Lineup Model, I predicted Brive to win by 11.02,  and Brive won by 9.0. That's an absolute error of 2.0 for the margin of victory, while the average error as been 14.4 for the past six months. So this prediction was more accurate than 75.3% of my recent predictions.
 ### Projected Performances - Lineup Model
 
 <p float="left">

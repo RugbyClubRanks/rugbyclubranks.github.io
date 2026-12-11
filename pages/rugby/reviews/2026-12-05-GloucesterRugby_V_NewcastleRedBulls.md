@@ -6,9 +6,9 @@ categories: rugby "Gallagher Premiership 26/27" match projection
 ---
 ## Club Level Predictions
 
-Now that the game has been played, lets see how the club predictions did. I predicted Gloucester Rugby to win by 13.82, and Gloucester Rugby won by 32.0. That's an absolute error of 18.2 for the margin of victory, while my average absolute error has been 14.7 over the past six months. This prediction was more accurate than 32.1% of my recent predictions.
+Now that the game has been played, lets see how the club predictions did. I predicted Gloucester Rugby to win by 13.78, and Gloucester Rugby won by 32.0. That's an absolute error of 18.2 for the margin of victory, while my average absolute error has been 14.7 over the past six months. This prediction was more accurate than 32.0% of my recent predictions.
 
-For the Over/Under model, I predicted a total of 49.5 and we have an actual total of 74.0. That's an absolute error of 24.5 compared to a six month average of 14.2. This prediction was more accurate than 16.0% of my recent predictions.
+For the Over/Under model, I predicted a total of 49.5 and we have an actual total of 74.0. That's an absolute error of 24.5 compared to a six month average of 14.2. This prediction was more accurate than 16.1% of my recent predictions.
 ### Projected Performances - Club Model
 
 <p float="left">

@@ -6,9 +6,9 @@ categories: rugby "RFU Championship 26/27" match review
 ---
 ## Club Level Predictions
 
-The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Ealing Trailfinders to win by 8.64. Model confidence: LEAN (76% favorite win probability).
+The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Ealing Trailfinders to win by 8.25. Model confidence: LEAN (75% favorite win probability).
 
-Our Over/Under is 49.5 - and combined with the spread above, we have a predicted scoreline of 20 to 29
+Our Over/Under is 49.5 - and combined with the spread above, we have a predicted scoreline of 21 to 29
 
 Each club has a rating and a rating deviation (similar to a Glicko rating), and expected performances can be generated. This allows for simulated matches and spreads like the ones below.
 ### Projected Performances - Club Model
