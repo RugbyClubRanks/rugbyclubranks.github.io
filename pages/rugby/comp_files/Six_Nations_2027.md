@@ -1,6 +1,6 @@
 ---
 title: "Six Nations 2027"
-date: 2026-12-11 6:00:00 -0500
+date: 2026-12-17 6:00:00 -0500
 categories: rugby model review projection
 layout: page
 aside:
@@ -14,12 +14,12 @@ aside:
 
 | Club     |   To Play |   Projected Wins |   Projected Differential |   Projected Losing Bonus Points | Projected Try Bonus Points   |   Projected Competition Points |
 |:---------|----------:|-----------------:|-------------------------:|--------------------------------:|:-----------------------------|-------------------------------:|
-| France   |         5 |            3.575 |                   45.1   |                           0.632 |                              |                         15.136 |
-| Ireland  |         5 |            3.468 |                   33.87  |                           0.819 |                              |                         15.003 |
-| England  |         5 |            3.475 |                   45.462 |                           0.711 |                              |                         14.807 |
-| Wales    |         5 |            1.893 |                  -18.203 |                           1.027 |                              |                          8.865 |
-| Scotland |         5 |            1.935 |                  -16.408 |                           0.825 |                              |                          8.811 |
-| Italy    |         5 |            0.318 |                  -89.821 |                           0.594 |                              |                          1.986 |
+| Ireland  |         5 |            3.496 |                   35.279 |                           0.795 |                              |                         15.073 |
+| France   |         5 |            3.558 |                   43.038 |                           0.624 |                              |                         15.048 |
+| England  |         5 |            3.466 |                   44.683 |                           0.758 |                              |                         14.858 |
+| Scotland |         5 |            1.974 |                  -14.749 |                           0.845 |                              |                          8.997 |
+| Wales    |         5 |            1.829 |                  -19.345 |                           1.062 |                              |                          8.704 |
+| Italy    |         5 |            0.322 |                  -88.906 |                           0.619 |                              |                          2.023 |
 
 
 
@@ -27,40 +27,20 @@ aside:
 
 | Club     |   Played |   Wins |   Point Differential |   Losing Bonus Points | Try Bonus Points   |   Competition Points |
 |:---------|---------:|-------:|---------------------:|----------------------:|:-------------------|---------------------:|
-| France   |        5 |  3.575 |               45.1   |                 0.632 |                    |               15.136 |
-| Ireland  |        5 |  3.468 |               33.87  |                 0.819 |                    |               15.003 |
-| England  |        5 |  3.475 |               45.462 |                 0.711 |                    |               14.807 |
-| Wales    |        5 |  1.893 |              -18.203 |                 1.027 |                    |                8.865 |
-| Scotland |        5 |  1.935 |              -16.408 |                 0.825 |                    |                8.811 |
-| Italy    |        5 |  0.318 |              -89.821 |                 0.594 |                    |                1.986 |
+| Ireland  |        5 |  3.496 |               35.279 |                 0.795 |                    |               15.073 |
+| France   |        5 |  3.558 |               43.038 |                 0.624 |                    |               15.048 |
+| England  |        5 |  3.466 |               44.683 |                 0.758 |                    |               14.858 |
+| Scotland |        5 |  1.974 |              -14.749 |                 0.845 |                    |                8.997 |
+| Wales    |        5 |  1.829 |              -19.345 |                 1.062 |                    |                8.704 |
+| Italy    |        5 |  0.322 |              -88.906 |                 0.619 |                    |                2.023 |
 
 
 
 ## Future Predictions
 ### Week 1
-#### Ireland V England on 2027/02/05
-
-Average Margin: Ireland by 4.1
-
-<p float="left">
-<img src="plots/2027-02-05-Ireland_V_England_club_performances.png" width="32%" />
-<img src="plots/2027-02-05-Ireland_V_England_club_resultbar.png" width="32%" />
-<img src="plots/2027-02-05-Ireland_V_England_club_spreads.png" width="32%" />
-</p>
-
-#### France V Wales on 2027/02/06
-
-Average Margin: France by 15.4
-
-<p float="left">
-<img src="plots/2027-02-06-France_V_Wales_club_performances.png" width="32%" />
-<img src="plots/2027-02-06-France_V_Wales_club_resultbar.png" width="32%" />
-<img src="plots/2027-02-06-France_V_Wales_club_spreads.png" width="32%" />
-</p>
-
 #### Scotland V Italy on 2027/02/06
 
-Average Margin: Scotland by 16.8
+Average Margin: Scotland by 16.4
 
 <p float="left">
 <img src="plots/2027-02-06-Scotland_V_Italy_club_performances.png" width="32%" />
@@ -68,10 +48,20 @@ Average Margin: Scotland by 16.8
 <img src="plots/2027-02-06-Scotland_V_Italy_club_spreads.png" width="32%" />
 </p>
 
+#### France V Wales on 2027/02/06
+
+Average Margin: France by 15.0
+
+<p float="left">
+<img src="plots/2027-02-06-France_V_Wales_club_performances.png" width="32%" />
+<img src="plots/2027-02-06-France_V_Wales_club_resultbar.png" width="32%" />
+<img src="plots/2027-02-06-France_V_Wales_club_spreads.png" width="32%" />
+</p>
+
 ### Week 2
 #### Scotland V Wales on 2027/02/13
 
-Average Margin: Scotland by 3.2
+Average Margin: Scotland by 4.0
 
 <p float="left">
 <img src="plots/2027-02-13-Scotland_V_Wales_club_performances.png" width="32%" />
@@ -81,7 +71,7 @@ Average Margin: Scotland by 3.2
 
 #### Italy V Ireland on 2027/02/13
 
-Average Margin: Ireland by 18.2
+Average Margin: Ireland by 18.7
 
 <p float="left">
 <img src="plots/2027-02-13-Italy_V_Ireland_club_performances.png" width="32%" />
@@ -91,7 +81,7 @@ Average Margin: Ireland by 18.2
 
 #### England V France on 2027/02/14
 
-Average Margin: England by 2.9
+Average Margin: England by 3.0
 
 <p float="left">
 <img src="plots/2027-02-14-England_V_France_club_performances.png" width="32%" />
@@ -100,19 +90,9 @@ Average Margin: England by 2.9
 </p>
 
 ### Week 3
-#### Wales V Ireland on 2027/02/20
-
-Average Margin: Ireland by 4.3
-
-<p float="left">
-<img src="plots/2027-02-20-Wales_V_Ireland_club_performances.png" width="32%" />
-<img src="plots/2027-02-20-Wales_V_Ireland_club_resultbar.png" width="32%" />
-<img src="plots/2027-02-20-Wales_V_Ireland_club_spreads.png" width="32%" />
-</p>
-
 #### England V Italy on 2027/02/20
 
-Average Margin: England by 27.5
+Average Margin: England by 26.8
 
 <p float="left">
 <img src="plots/2027-02-20-England_V_Italy_club_performances.png" width="32%" />
@@ -120,9 +100,19 @@ Average Margin: England by 27.5
 <img src="plots/2027-02-20-England_V_Italy_club_spreads.png" width="32%" />
 </p>
 
+#### Wales V Ireland on 2027/02/20
+
+Average Margin: Ireland by 4.7
+
+<p float="left">
+<img src="plots/2027-02-20-Wales_V_Ireland_club_performances.png" width="32%" />
+<img src="plots/2027-02-20-Wales_V_Ireland_club_resultbar.png" width="32%" />
+<img src="plots/2027-02-20-Wales_V_Ireland_club_spreads.png" width="32%" />
+</p>
+
 #### France V Scotland on 2027/02/21
 
-Average Margin: France by 16.8
+Average Margin: France by 16.0
 
 <p float="left">
 <img src="plots/2027-02-21-France_V_Scotland_club_performances.png" width="32%" />
@@ -131,9 +121,19 @@ Average Margin: France by 16.8
 </p>
 
 ### Week 4
+#### Scotland V Ireland on 2027/03/05
+
+Average Margin: Ireland by 4.8
+
+<p float="left">
+<img src="plots/2027-03-05-Scotland_V_Ireland_club_performances.png" width="32%" />
+<img src="plots/2027-03-05-Scotland_V_Ireland_club_resultbar.png" width="32%" />
+<img src="plots/2027-03-05-Scotland_V_Ireland_club_spreads.png" width="32%" />
+</p>
+
 #### Italy V France on 2027/03/06
 
-Average Margin: France by 18.4
+Average Margin: France by 18.2
 
 <p float="left">
 <img src="plots/2027-03-06-Italy_V_France_club_performances.png" width="32%" />
@@ -143,7 +143,7 @@ Average Margin: France by 18.4
 
 #### Wales V England on 2027/03/06
 
-Average Margin: England by 4.3
+Average Margin: England by 4.4
 
 <p float="left">
 <img src="plots/2027-03-06-Wales_V_England_club_performances.png" width="32%" />
@@ -154,7 +154,7 @@ Average Margin: England by 4.3
 ### Week 5
 #### Ireland V France on 2027/03/13
 
-Average Margin: Ireland by 2.6
+Average Margin: Ireland by 3.1
 
 <p float="left">
 <img src="plots/2027-03-13-Ireland_V_France_club_performances.png" width="32%" />
@@ -164,7 +164,7 @@ Average Margin: Ireland by 2.6
 
 #### Italy V Wales on 2027/03/13
 
-Average Margin: Wales by 9.0
+Average Margin: Wales by 8.8
 
 <p float="left">
 <img src="plots/2027-03-13-Italy_V_Wales_club_performances.png" width="32%" />
@@ -174,7 +174,7 @@ Average Margin: Wales by 9.0
 
 #### England V Scotland on 2027/03/13
 
-Average Margin: England by 14.9
+Average Margin: England by 14.5
 
 <p float="left">
 <img src="plots/2027-03-13-England_V_Scotland_club_performances.png" width="32%" />
