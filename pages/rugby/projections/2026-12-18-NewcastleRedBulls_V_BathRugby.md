@@ -6,7 +6,7 @@ categories: rugby "Gallagher Premiership 26/27" match review
 ---
 ## Club Level Predictions
 
-The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Bath Rugby to win by 5.58. Model confidence: LEAN (80% favorite win probability).
+The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Bath Rugby to win by 5.54. Model confidence: LEAN (80% favorite win probability).
 
 Our Over/Under is 46.5 - and combined with the spread above, we have a predicted scoreline of 20 to 26
 
@@ -31,7 +31,7 @@ Each club has a rating and a rating deviation (similar to a Glicko rating), and 
 
 ## Player Level Predictions
 
-The second set of predictions is based around the players themselves - each player gets a rating, and their contribution is weighted by their time on the field. The Lineup Model is currently predicting Newcastle Red Bulls to win by 3.95 Model confidence: TOSS-UP (63% favorite win probability).
+The second set of predictions is based around the players themselves - each player gets a rating, and their contribution is weighted by their time on the field. The Lineup Model is currently predicting Newcastle Red Bulls to win by 3.03 Model confidence: TOSS-UP (61% favorite win probability).
 ### Projected Performances - Lineup Model
 
 <p float="left">

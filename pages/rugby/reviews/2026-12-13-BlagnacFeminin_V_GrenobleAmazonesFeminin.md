@@ -6,9 +6,9 @@ categories: rugby "Elite 1 2026" match projection
 ---
 ## Club Level Predictions
 
-Now that the game has been played, lets see how the club predictions did. I predicted Blagnac Feminin to win by 3.17, and Blagnac Feminin won by 9.0. That's an absolute error of 5.8 for the margin of victory, while my average absolute error has been 14.6 over the past six months. This prediction was more accurate than 73.1% of my recent predictions.
+Now that the game has been played, lets see how the club predictions did. I predicted Blagnac Feminin to win by 3.41, and Blagnac Feminin won by 9.0. That's an absolute error of 5.6 for the margin of victory, while my average absolute error has been 14.6 over the past six months. This prediction was more accurate than 74.5% of my recent predictions.
 
-For the Over/Under model, I predicted a total of 44.5 and we have an actual total of 33.0. That's an absolute error of 11.5 compared to a six month average of 14.2. This prediction was more accurate than 50.1% of my recent predictions.
+For the Over/Under model, I predicted a total of 45.5 and we have an actual total of 33.0. That's an absolute error of 12.5 compared to a six month average of 14.2. This prediction was more accurate than 46.6% of my recent predictions.
 ### Projected Performances - Club Model
 
 <p float="left">
@@ -29,7 +29,7 @@ For the Over/Under model, I predicted a total of 44.5 and we have an actual tota
 
 ## Player Level Predictions
 
-With the Lineup Model, I predicted Blagnac Feminin to win by 9.85,  and Blagnac Feminin won by 9.0. That's an absolute error of 0.8 for the margin of victory, while the average error as been 14.3 for the past six months. So this prediction was more accurate than 79.1% of my recent predictions.
+With the Lineup Model, I predicted Blagnac Feminin to win by 10.04,  and Blagnac Feminin won by 9.0. That's an absolute error of 1.0 for the margin of victory, while the average error as been 14.3 for the past six months. So this prediction was more accurate than 78.2% of my recent predictions.
 ### Projected Performances - Lineup Model
 
 <p float="left">

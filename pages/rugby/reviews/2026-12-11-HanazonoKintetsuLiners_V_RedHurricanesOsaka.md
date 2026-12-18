@@ -6,7 +6,7 @@ categories: rugby "Japan Rugby League One D2 26/27" match projection
 ---
 ## Club Level Predictions
 
-Now that the game has been played, lets see how the club predictions did. I predicted Hanazono Kintetsu Liners to win by 11.55, and Red Hurricanes Osaka won by 3.0. That's an absolute error of 14.6 for the margin of victory, while my average absolute error has been 14.6 over the past six months. This prediction was more accurate than 40.9% of my recent predictions.
+Now that the game has been played, lets see how the club predictions did. I predicted Hanazono Kintetsu Liners to win by 10.95, and Red Hurricanes Osaka won by 3.0. That's an absolute error of 14.0 for the margin of victory, while my average absolute error has been 14.6 over the past six months. This prediction was more accurate than 42.6% of my recent predictions.
 
 For the Over/Under model, I predicted a total of 50.5 and we have an actual total of 83.0. That's an absolute error of 32.5 compared to a six month average of 14.2. This prediction was more accurate than 6.8% of my recent predictions.
 ### Projected Performances - Club Model
@@ -29,7 +29,7 @@ For the Over/Under model, I predicted a total of 50.5 and we have an actual tota
 
 ## Player Level Predictions
 
-With the Lineup Model, I predicted Hanazono Kintetsu Liners to win by 10.28,  and Red Hurricanes Osaka won by 3.0. That's an absolute error of 13.3 for the margin of victory, while the average error as been 14.3 for the past six months. So this prediction was more accurate than 37.0% of my recent predictions.
+With the Lineup Model, I predicted Hanazono Kintetsu Liners to win by 10.98,  and Red Hurricanes Osaka won by 3.0. That's an absolute error of 14.0 for the margin of victory, while the average error as been 14.3 for the past six months. So this prediction was more accurate than 35.0% of my recent predictions.
 ### Projected Performances - Lineup Model
 
 <p float="left">

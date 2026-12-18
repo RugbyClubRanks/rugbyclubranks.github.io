@@ -6,9 +6,9 @@ categories: rugby "Elite 1 2026" match projection
 ---
 ## Club Level Predictions
 
-Now that the game has been played, lets see how the club predictions did. I predicted Montpellier Feminin to win by 27.43, and Montpellier Feminin won by 43.0. That's an absolute error of 15.6 for the margin of victory, while my average absolute error has been 14.6 over the past six months. This prediction was more accurate than 37.5% of my recent predictions.
+Now that the game has been played, lets see how the club predictions did. I predicted Montpellier Feminin to win by 27.1, and Montpellier Feminin won by 43.0. That's an absolute error of 15.9 for the margin of victory, while my average absolute error has been 14.6 over the past six months. This prediction was more accurate than 36.4% of my recent predictions.
 
-For the Over/Under model, I predicted a total of 41.5 and we have an actual total of 43.0. That's an absolute error of 1.5 compared to a six month average of 14.2. This prediction was more accurate than 92.4% of my recent predictions.
+For the Over/Under model, I predicted a total of 41.5 and we have an actual total of 43.0. That's an absolute error of 1.5 compared to a six month average of 14.2. This prediction was more accurate than 92.3% of my recent predictions.
 ### Projected Performances - Club Model
 
 <p float="left">
@@ -29,7 +29,7 @@ For the Over/Under model, I predicted a total of 41.5 and we have an actual tota
 
 ## Player Level Predictions
 
-With the Lineup Model, I predicted Montpellier Feminin to win by 14.71,  and Montpellier Feminin won by 43.0. That's an absolute error of 28.3 for the margin of victory, while the average error as been 14.3 for the past six months. So this prediction was more accurate than 10.0% of my recent predictions.
+With the Lineup Model, I predicted Montpellier Feminin to win by 15.11,  and Montpellier Feminin won by 43.0. That's an absolute error of 27.9 for the margin of victory, while the average error as been 14.3 for the past six months. So this prediction was more accurate than 10.4% of my recent predictions.
 ### Projected Performances - Lineup Model
 
 <p float="left">

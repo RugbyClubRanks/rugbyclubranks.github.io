@@ -6,9 +6,9 @@ categories: rugby "Rugby Europe Super Cup 2026" match projection
 ---
 ## Club Level Predictions
 
-Now that the game has been played, lets see how the club predictions did. I predicted Lusitanos XV to win by 15.89, and Lusitanos XV won by 32.0. That's an absolute error of 16.1 for the margin of victory, while my average absolute error has been 14.6 over the past six months. This prediction was more accurate than 36.1% of my recent predictions.
+Now that the game has been played, lets see how the club predictions did. I predicted Lusitanos XV to win by 16.17, and Lusitanos XV won by 32.0. That's an absolute error of 15.8 for the margin of victory, while my average absolute error has been 14.6 over the past six months. This prediction was more accurate than 36.7% of my recent predictions.
 
-For the Over/Under model, I predicted a total of 44.5 and we have an actual total of 48.0. That's an absolute error of 3.5 compared to a six month average of 14.2. This prediction was more accurate than 84.8% of my recent predictions.
+For the Over/Under model, I predicted a total of 45.5 and we have an actual total of 48.0. That's an absolute error of 2.5 compared to a six month average of 14.2. This prediction was more accurate than 88.8% of my recent predictions.
 ### Projected Performances - Club Model
 
 <p float="left">

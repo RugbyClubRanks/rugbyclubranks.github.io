@@ -256,33 +256,6 @@ Competition Error: 15.54 points per match
 [2026/12/19 - Liceo Frances V Cisneros](projections/2026-12-19-LiceoFrances_V_Cisneros)
 
 [2026/12/19 - UE Santboiana V Ordizia](projections/2026-12-19-UESantboiana_V_Ordizia)
-### Pro D2
-
-[In depth model review and projections for Pro D2 26/27](comp_files/Pro_D2_2627)
-
-Competition Accuracy: 85 of 113 (75.22%)
-
-Competition Error: 13.99 points per match
-
-Last Two Week Accuracy: 7 of 8 (87.5%)
-
-Last Two Week Error: 15.75 points per match
-
-[2026/12/18 - Valence Romans Drome Rugby V Agen](projections/2026-12-18-ValenceRomansDromeRugby_V_Agen)
-
-[2026/12/18 - USON Nevers V Provence Rugby](projections/2026-12-18-USONNevers_V_ProvenceRugby)
-
-[2026/12/18 - US Montauban V Nice](projections/2026-12-18-USMontauban_V_Nice)
-
-[2026/12/18 - Oyonnax V Colomiers](projections/2026-12-18-Oyonnax_V_Colomiers)
-
-[2026/12/18 - Brive V Soyaux-Angouleme](projections/2026-12-18-Brive_V_Soyaux-Angouleme)
-
-[2026/12/17 - Dax V Grenoble](projections/2026-12-17-Dax_V_Grenoble)
-
-[2026/12/18 - Aurillac V Narbonne](projections/2026-12-18-Aurillac_V_Narbonne)
-
-[2026/12/18 - Beziers V Biarritz Olympique](projections/2026-12-18-Beziers_V_BiarritzOlympique)
 ### RFU Championship
 
 [In depth model review and projections for RFU Championship 26/27](comp_files/RFU_Championship_2627)
@@ -294,6 +267,8 @@ Competition Error: 14.63 points per match
 Last Two Week Accuracy: 6 of 7 (85.71%)
 
 Last Two Week Error: 4.44 points per match
+
+[2026/12/26 - Doncaster V Caldy](projections/2026-12-26-Doncaster_V_Caldy)
 
 [2026/12/18 - Cornish Pirates V Ampthill](projections/2026-12-18-CornishPirates_V_Ampthill)
 
@@ -312,8 +287,6 @@ Last Two Week Error: 4.44 points per match
 [2026/12/26 - Ampthill V Blackheath](projections/2026-12-26-Ampthill_V_Blackheath)
 
 [2026/12/26 - Coventry V Hartpury College](projections/2026-12-26-Coventry_V_HartpuryCollege)
-
-[2026/12/26 - Doncaster V Caldy](projections/2026-12-26-Doncaster_V_Caldy)
 
 [2026/12/26 - Richmond V Bedford](projections/2026-12-26-Richmond_V_Bedford)
 
@@ -336,6 +309,31 @@ Last Two Week Error: 4.44 points per match
 [2027/01/02 - Hartpury College V Coventry](projections/2027-01-02-HartpuryCollege_V_Coventry)
 
 [2027/01/02 - Rotherham Titans V Chinnor](projections/2027-01-02-RotherhamTitans_V_Chinnor)
+### Pro D2
+
+[In depth model review and projections for Pro D2 26/27](comp_files/Pro_D2_2627)
+
+Competition Accuracy: 86 of 114 (75.44%)
+
+Competition Error: 13.91 points per match
+
+Last Two Week Accuracy: 8 of 9 (88.89%)
+
+Last Two Week Error: 14.53 points per match
+
+[2026/12/18 - USON Nevers V Provence Rugby](projections/2026-12-18-USONNevers_V_ProvenceRugby)
+
+[2026/12/18 - Valence Romans Drome Rugby V Agen](projections/2026-12-18-ValenceRomansDromeRugby_V_Agen)
+
+[2026/12/18 - US Montauban V Nice](projections/2026-12-18-USMontauban_V_Nice)
+
+[2026/12/18 - Oyonnax V Colomiers](projections/2026-12-18-Oyonnax_V_Colomiers)
+
+[2026/12/18 - Aurillac V Narbonne](projections/2026-12-18-Aurillac_V_Narbonne)
+
+[2026/12/18 - Beziers V Biarritz Olympique](projections/2026-12-18-Beziers_V_BiarritzOlympique)
+
+[2026/12/18 - Brive V Soyaux-Angouleme](projections/2026-12-18-Brive_V_Soyaux-Angouleme)
 ### Japan Rugby League One D2
 
 [In depth model review and projections for Japan Rugby League One D2 26/27](comp_files/Japan_Rugby_League_One_D2_2627)

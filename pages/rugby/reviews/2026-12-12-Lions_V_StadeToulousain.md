@@ -6,9 +6,9 @@ categories: rugby "European Rugby Champions Cup 26/27" match projection
 ---
 ## Club Level Predictions
 
-Now that the game has been played, lets see how the club predictions did. I predicted Stade Toulousain to win by 0.42, and Stade Toulousain won by 21.0. That's an absolute error of 20.6 for the margin of victory, while my average absolute error has been 14.6 over the past six months. This prediction was more accurate than 25.7% of my recent predictions.
+Now that the game has been played, lets see how the club predictions did. I predicted Stade Toulousain to win by 0.73, and Stade Toulousain won by 21.0. That's an absolute error of 20.3 for the margin of victory, while my average absolute error has been 14.6 over the past six months. This prediction was more accurate than 26.7% of my recent predictions.
 
-For the Over/Under model, I predicted a total of 50.5 and we have an actual total of 35.0. That's an absolute error of 15.5 compared to a six month average of 14.2. This prediction was more accurate than 37.7% of my recent predictions.
+For the Over/Under model, I predicted a total of 50.5 and we have an actual total of 35.0. That's an absolute error of 15.5 compared to a six month average of 14.2. This prediction was more accurate than 37.8% of my recent predictions.
 ### Projected Performances - Club Model
 
 <p float="left">
@@ -29,7 +29,7 @@ For the Over/Under model, I predicted a total of 50.5 and we have an actual tota
 
 ## Player Level Predictions
 
-With the Lineup Model, I predicted Stade Toulousain to win by 9.25,  and Stade Toulousain won by 21.0. That's an absolute error of 11.8 for the margin of victory, while the average error as been 14.3 for the past six months. So this prediction was more accurate than 40.6% of my recent predictions.
+With the Lineup Model, I predicted Stade Toulousain to win by 10.26,  and Stade Toulousain won by 21.0. That's an absolute error of 10.7 for the margin of victory, while the average error as been 14.3 for the past six months. So this prediction was more accurate than 43.0% of my recent predictions.
 ### Projected Performances - Lineup Model
 
 <p float="left">

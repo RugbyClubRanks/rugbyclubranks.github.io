@@ -6,9 +6,9 @@ categories: rugby "Japan Rugby League One 26/27" match projection
 ---
 ## Club Level Predictions
 
-Now that the game has been played, lets see how the club predictions did. I predicted Mitsubishi Dynaboars to win by 0.37, and Yokohama Canon Eagles won by 12.0. That's an absolute error of 12.4 for the margin of victory, while my average absolute error has been 14.6 over the past six months. This prediction was more accurate than 48.5% of my recent predictions.
+Now that the game has been played, lets see how the club predictions did. I predicted Mitsubishi Dynaboars to win by 0.62, and Yokohama Canon Eagles won by 12.0. That's an absolute error of 12.6 for the margin of victory, while my average absolute error has been 14.6 over the past six months. This prediction was more accurate than 48.1% of my recent predictions.
 
-For the Over/Under model, I predicted a total of 51.5 and we have an actual total of 50.0. That's an absolute error of 1.5 compared to a six month average of 14.2. This prediction was more accurate than 92.4% of my recent predictions.
+For the Over/Under model, I predicted a total of 52.5 and we have an actual total of 50.0. That's an absolute error of 2.5 compared to a six month average of 14.2. This prediction was more accurate than 88.8% of my recent predictions.
 ### Projected Performances - Club Model
 
 <p float="left">
