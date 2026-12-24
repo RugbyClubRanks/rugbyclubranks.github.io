@@ -5,13 +5,13 @@
 HEADERSTART
 ---
 layout: page
-title: Harlequins Women V Loughborough Lightning on 2026/12/28
+title: Harlequins Ladies V Loughborough Lightning on 2026/12/28
 date: 2026-12-28
 categories: rugby "PWR 26/27" match review
 ---
 ## Club Level Predictions
 
-The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Harlequins Women to win by 2.48. Model confidence: TOSS-UP (59% favorite win probability).
+The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Harlequins Women to win by 2.14. Model confidence: TOSS-UP (57% favorite win probability).
 
 Our Over/Under is 46.5 - and combined with the spread above, we have a predicted scoreline of 24 to 22
 

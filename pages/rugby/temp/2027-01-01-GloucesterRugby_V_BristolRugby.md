@@ -11,7 +11,7 @@ categories: rugby "Gallagher Premiership 26/27" match review
 ---
 ## Club Level Predictions
 
-The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Gloucester Rugby to win by 5.06. Model confidence: LEAN (74% favorite win probability).
+The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Gloucester Rugby to win by 4.95. Model confidence: LEAN (76% favorite win probability).
 
 Our Over/Under is 48.5 - and combined with the spread above, we have a predicted scoreline of 27 to 22
 

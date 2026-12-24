@@ -11,7 +11,7 @@ categories: rugby "Top 14 26/27" match review
 ---
 ## Club Level Predictions
 
-The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Bordeaux Begles to win by 0.98. Model confidence: TOSS-UP (54% favorite win probability).
+The first set of predictions treats a club as the smallest object, as the club develops its members, organizes a gameplan, and deploys its players as needed for each match. This Club Model is currently predicting Bordeaux Begles to win by 1.12. Model confidence: TOSS-UP (54% favorite win probability).
 
 Our Over/Under is 47.5 - and combined with the spread above, we have a predicted scoreline of 23 to 24
 

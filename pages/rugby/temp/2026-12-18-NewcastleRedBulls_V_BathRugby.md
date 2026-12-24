@@ -11,9 +11,9 @@ categories: rugby "Gallagher Premiership 26/27" match projection
 ---
 ## Club Level Predictions
 
-Now that the game has been played, lets see how the club predictions did. I predicted Bath Rugby to win by 7.03, and Bath Rugby won by 60.0. That's an absolute error of 53.0 for the margin of victory, while my average absolute error has been 14.6 over the past six months. This prediction was more accurate than 0.7% of my recent predictions.
+Now that the game has been played, lets see how the club predictions did. I predicted Bath Rugby to win by 7.1, and Bath Rugby won by 60.0. That's an absolute error of 52.9 for the margin of victory, while my average absolute error has been 14.7 over the past six months. This prediction was more accurate than 0.8% of my recent predictions.
 
-For the Over/Under model, I predicted a total of 50.5 and we have an actual total of 94.0. That's an absolute error of 43.5 compared to a six month average of 14.2. This prediction was more accurate than 2.7% of my recent predictions.
+For the Over/Under model, I predicted a total of 50.5 and we have an actual total of 94.0. That's an absolute error of 43.5 compared to a six month average of 14.1. This prediction was more accurate than 2.8% of my recent predictions.
 ### Projected Performances - Club Model
 
 <p float="left">
@@ -34,7 +34,7 @@ For the Over/Under model, I predicted a total of 50.5 and we have an actual tota
 
 ## Player Level Predictions
 
-With the Lineup Model, I predicted Bath Rugby to win by 0.13,  and Bath Rugby won by 60.0. That's an absolute error of 59.9 for the margin of victory, while the average error as been 14.3 for the past six months. So this prediction was more accurate than 0.5% of my recent predictions.
+With the Lineup Model, I predicted Bath Rugby to win by 0.48,  and Bath Rugby won by 60.0. That's an absolute error of 59.5 for the margin of victory, while the average error as been 14.3 for the past six months. So this prediction was more accurate than 0.6% of my recent predictions.
 ### Projected Performances - Lineup Model
 
 <p float="left">
