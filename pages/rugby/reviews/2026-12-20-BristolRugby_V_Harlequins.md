@@ -6,9 +6,9 @@ categories: rugby "Gallagher Premiership 26/27" match projection
 ---
 ## Club Level Predictions
 
-Now that the game has been played, lets see how the club predictions did. I predicted Bristol Rugby to win by 1.3, and Bristol Rugby won by 12.0. That's an absolute error of 10.7 for the margin of victory, while my average absolute error has been 14.7 over the past six months. This prediction was more accurate than 55.2% of my recent predictions.
+Now that the game has been played, lets see how the club predictions did. I predicted Bristol Rugby to win by 2.03, and Bristol Rugby won by 12.0. That's an absolute error of 10.0 for the margin of victory, while my average absolute error has been 14.7 over the past six months. This prediction was more accurate than 57.6% of my recent predictions.
 
-For the Over/Under model, I predicted a total of 48.5 and we have an actual total of 42.0. That's an absolute error of 6.5 compared to a six month average of 14.1. This prediction was more accurate than 71.6% of my recent predictions.
+For the Over/Under model, I predicted a total of 49.5 and we have an actual total of 42.0. That's an absolute error of 7.5 compared to a six month average of 14.1. This prediction was more accurate than 66.8% of my recent predictions.
 ### Projected Performances - Club Model
 
 <p float="left">
@@ -29,7 +29,7 @@ For the Over/Under model, I predicted a total of 48.5 and we have an actual tota
 
 ## Player Level Predictions
 
-With the Lineup Model, I predicted Bristol Rugby to win by 8.59,  and Bristol Rugby won by 12.0. That's an absolute error of 3.4 for the margin of victory, while the average error as been 14.3 for the past six months. So this prediction was more accurate than 68.4% of my recent predictions.
+With the Lineup Model, I predicted Bristol Rugby to win by 8.64,  and Bristol Rugby won by 12.0. That's an absolute error of 3.4 for the margin of victory, while the average error as been 14.3 for the past six months. So this prediction was more accurate than 68.4% of my recent predictions.
 ### Projected Performances - Lineup Model
 
 <p float="left">

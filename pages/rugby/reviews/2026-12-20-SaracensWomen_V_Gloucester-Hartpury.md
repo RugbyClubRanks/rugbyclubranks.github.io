@@ -6,9 +6,9 @@ categories: rugby "PWR 26/27" match projection
 ---
 ## Club Level Predictions
 
-Now that the game has been played, lets see how the club predictions did. I predicted Saracens Women to win by 14.36, and Gloucester-Hartpury won by 3.0. That's an absolute error of 17.4 for the margin of victory, while my average absolute error has been 14.7 over the past six months. This prediction was more accurate than 33.8% of my recent predictions.
+Now that the game has been played, lets see how the club predictions did. I predicted Saracens Women to win by 14.49, and Gloucester-Hartpury won by 3.0. That's an absolute error of 17.5 for the margin of victory, while my average absolute error has been 14.7 over the past six months. This prediction was more accurate than 33.6% of my recent predictions.
 
-For the Over/Under model, I predicted a total of 46.5 and we have an actual total of 61.0. That's an absolute error of 14.5 compared to a six month average of 14.1. This prediction was more accurate than 39.5% of my recent predictions.
+For the Over/Under model, I predicted a total of 47.5 and we have an actual total of 61.0. That's an absolute error of 13.5 compared to a six month average of 14.1. This prediction was more accurate than 42.3% of my recent predictions.
 ### Projected Performances - Club Model
 
 <p float="left">

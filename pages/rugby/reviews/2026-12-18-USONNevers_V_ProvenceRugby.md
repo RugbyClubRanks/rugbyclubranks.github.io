@@ -6,9 +6,9 @@ categories: rugby "Pro D2 26/27" match projection
 ---
 ## Club Level Predictions
 
-Now that the game has been played, lets see how the club predictions did. I predicted Provence Rugby to win by 6.38, and Provence Rugby won by 2.0. That's an absolute error of 4.4 for the margin of victory, while my average absolute error has been 14.7 over the past six months. This prediction was more accurate than 79.5% of my recent predictions.
+Now that the game has been played, lets see how the club predictions did. I predicted Provence Rugby to win by 6.71, and Provence Rugby won by 2.0. That's an absolute error of 4.7 for the margin of victory, while my average absolute error has been 14.7 over the past six months. This prediction was more accurate than 78.4% of my recent predictions.
 
-For the Over/Under model, I predicted a total of 50.5 and we have an actual total of 60.0. That's an absolute error of 9.5 compared to a six month average of 14.1. This prediction was more accurate than 58.0% of my recent predictions.
+For the Over/Under model, I predicted a total of 50.5 and we have an actual total of 60.0. That's an absolute error of 9.5 compared to a six month average of 14.1. This prediction was more accurate than 57.9% of my recent predictions.
 ### Projected Performances - Club Model
 
 <p float="left">
@@ -29,7 +29,7 @@ For the Over/Under model, I predicted a total of 50.5 and we have an actual tota
 
 ## Player Level Predictions
 
-With the Lineup Model, I predicted Provence Rugby to win by 7.42,  and Provence Rugby won by 2.0. That's an absolute error of 5.4 for the margin of victory, while the average error as been 14.3 for the past six months. So this prediction was more accurate than 61.1% of my recent predictions.
+With the Lineup Model, I predicted Provence Rugby to win by 7.95,  and Provence Rugby won by 2.0. That's an absolute error of 6.0 for the margin of victory, while the average error as been 14.3 for the past six months. So this prediction was more accurate than 58.3% of my recent predictions.
 ### Projected Performances - Lineup Model
 
 <p float="left">

@@ -6,7 +6,7 @@ categories: rugby "United Rugby Championship 26/27" match projection
 ---
 ## Club Level Predictions
 
-Now that the game has been played, lets see how the club predictions did. I predicted Stormers to win by 10.96, and Stormers won by 42.0. That's an absolute error of 31.0 for the margin of victory, while my average absolute error has been 14.7 over the past six months. This prediction was more accurate than 9.2% of my recent predictions.
+Now that the game has been played, lets see how the club predictions did. I predicted Stormers to win by 11.43, and Stormers won by 42.0. That's an absolute error of 30.6 for the margin of victory, while my average absolute error has been 14.7 over the past six months. This prediction was more accurate than 9.4% of my recent predictions.
 
 For the Over/Under model, I predicted a total of 47.5 and we have an actual total of 72.0. That's an absolute error of 24.5 compared to a six month average of 14.1. This prediction was more accurate than 15.9% of my recent predictions.
 ### Projected Performances - Club Model
@@ -29,7 +29,7 @@ For the Over/Under model, I predicted a total of 47.5 and we have an actual tota
 
 ## Player Level Predictions
 
-With the Lineup Model, I predicted Stormers to win by 13.61,  and Stormers won by 42.0. That's an absolute error of 28.4 for the margin of victory, while the average error as been 14.3 for the past six months. So this prediction was more accurate than 9.7% of my recent predictions.
+With the Lineup Model, I predicted Stormers to win by 13.06,  and Stormers won by 42.0. That's an absolute error of 28.9 for the margin of victory, while the average error as been 14.3 for the past six months. So this prediction was more accurate than 9.0% of my recent predictions.
 ### Projected Performances - Lineup Model
 
 <p float="left">
